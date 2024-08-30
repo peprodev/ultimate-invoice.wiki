@@ -20,7 +20,9 @@
 
 ## Table of Contents
 
-- [General Settings](#general-settings)
+<details>
+<summary>General Settings</summary>
+
   - [peprodevups_alert_after_active](#peprodevups_alert_after_active)
   - [puiw_debug_enabled](#puiw_debug_enabled)
   - [puiw_get_default_mail_pdf_temp_path](#puiw_get_default_mail_pdf_temp_path)
@@ -180,7 +182,11 @@
   - [puiw_section_color_html](#puiw_section_color_html)
   - [puiw_section_migrate_backup_html](#puiw_section_migrate_backup_html)
 
-- [Product Related](#product-related)
+</details>
+
+<details>
+<summary>Product Related</summary>
+
   - [pepro_one_page_purchase_categories_args](#pepro_one_page_purchase_categories_args)
   - [pepro_one_page_purchase_prodcuts_args](#pepro_one_page_purchase_prodcuts_args)
   - [pepro_one_page_purchase_prodcuts_date_format](#pepro_one_page_purchase_prodcuts_date_format)
@@ -204,7 +210,11 @@
   - [puiw_get_show_product_sku2](#puiw_get_show_product_sku2)
   - [puiw_get_woosb_show_bundled_products](#puiw_get_woosb_show_bundled_products)
 
-- [Invoice Related](#invoice-related)
+</details>
+
+<details>
+<summary>Invoice Related</summary>
+
   - [puiw_email_invoice_customer_subject](#puiw_email_invoice_customer_subject)
   - [pepro_ultimate_invoice_orders_action](#pepro_ultimate_invoice_orders_action)
   - [pepro_ultimate_invoice_default_options](#pepro_ultimate_invoice_default_options)
@@ -323,7 +333,11 @@
   - [puiw_printinvoice_get_order_final_prices](#puiw_printinvoice_get_order_final_prices)
   - [puiw_printinvoice_get_order_final_prices_pdf](#puiw_printinvoice_get_order_final_prices_pdf)
 
-- [Order Related](#order-related)
+</details>
+
+<details>
+<summary>Order Related</summary>
+
   - [puiw_valid_order_statuses_customer_auto_email](#puiw_valid_order_statuses_customer_auto_email)
   - [puiw_valid_order_statuses_shopmngr_auto_email](#puiw_valid_order_statuses_shopmngr_auto_email)
   - [puiw_generate_pdf_name_orderid_format](#puiw_generate_pdf_name_orderid_format)
@@ -351,6 +365,8 @@
   - [puiw_order_items_sort_by_force](#puiw_order_items_sort_by_force)
   - [puiw_order_items_sort_desc](#puiw_order_items_sort_desc)
 
+</details>
+
 ## Filter Hooks
 
 ### General Settings
@@ -360,6 +376,12 @@
 ```php
 /**
  * Filter related to peprodevups alert after active.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L198)
  */
 function puiw_peprodevups_alert_after_active($arg1, $arg2) {
     // Modify the output for peprodevups alert after active.
@@ -373,6 +395,12 @@ add_filter('peprodevups_alert_after_active', 'puiw_peprodevups_alert_after_activ
 ```php
 /**
  * Filter related to puiw debug enabled.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L53)
  */
 function puiw_puiw_debug_enabled($arg1, $arg2) {
     // Modify the output for puiw debug enabled.
@@ -386,6 +414,12 @@ add_filter('puiw_debug_enabled', 'puiw_puiw_debug_enabled', 10, 2);
 ```php
 /**
  * Filter related to puiw get default mail pdf temp path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1205)
  */
 function puiw_puiw_get_default_mail_pdf_temp_path($arg1, $arg2) {
     // Modify the output for puiw get default mail pdf temp path.
@@ -399,6 +433,12 @@ add_filter('puiw_get_default_mail_pdf_temp_path', 'puiw_puiw_get_default_mail_pd
 ```php
 /**
  * Filter related to puiw get default mail pdf temp path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1205)
  */
 function puiw_puiw_get_default_mail_pdf_temp_path($arg1, $arg2) {
     // Modify the output for puiw get default mail pdf temp path.
@@ -412,6 +452,12 @@ add_filter('puiw_get_default_mail_pdf_temp_path', 'puiw_puiw_get_default_mail_pd
 ```php
 /**
  * Filter related to puiw parse pdf template.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L2161)
  */
 function puiw_puiw_parse_pdf_template($arg1, $arg2) {
     // Modify the output for puiw parse pdf template.
@@ -425,6 +471,12 @@ add_filter('puiw_parse_pdf_template', 'puiw_puiw_parse_pdf_template', 10, 2);
 ```php
 /**
  * Filter related to puiw get templates list.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L980)
  */
 function puiw_puiw_get_templates_list($arg1, $arg2) {
     // Modify the output for puiw get templates list.
@@ -438,6 +490,12 @@ add_filter('puiw_get_templates_list', 'puiw_puiw_get_templates_list', 10, 2);
 ```php
 /**
  * Filter related to puiw load themes simple path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L985)
  */
 function puiw_puiw_load_themes_simple_path($arg1, $arg2) {
     // Modify the output for puiw load themes simple path.
@@ -451,6 +509,12 @@ add_filter('puiw_load_themes_simple_path', 'puiw_puiw_load_themes_simple_path', 
 ```php
 /**
  * Filter related to puiw load themes simple title.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L986)
  */
 function puiw_puiw_load_themes_simple_title($arg1, $arg2) {
     // Modify the output for puiw load themes simple title.
@@ -464,6 +528,12 @@ add_filter('puiw_load_themes_simple_title', 'puiw_puiw_load_themes_simple_title'
 ```php
 /**
  * Filter related to puiw load themes advanced info.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L998)
  */
 function puiw_puiw_load_themes_advanced_info($arg1, $arg2) {
     // Modify the output for puiw load themes advanced info.
@@ -477,6 +547,12 @@ add_filter('puiw_load_themes_advanced_info', 'puiw_puiw_load_themes_advanced_inf
 ```php
 /**
  * Filter related to puiw load themes return advanced.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L1001)
  */
 function puiw_puiw_load_themes_return_advanced($arg1, $arg2) {
     // Modify the output for puiw load themes return advanced.
@@ -490,6 +566,12 @@ add_filter('puiw_load_themes_return_advanced', 'puiw_puiw_load_themes_return_adv
 ```php
 /**
  * Filter related to puiw load themes return simple.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L1003)
  */
 function puiw_puiw_load_themes_return_simple($arg1, $arg2) {
     // Modify the output for puiw load themes return simple.
@@ -503,6 +585,12 @@ add_filter('puiw_load_themes_return_simple', 'puiw_puiw_load_themes_return_simpl
 ```php
 /**
  * Filter related to puiw documentation.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L1796)
  */
 function puiw_puiw_documentation($arg1, $arg2) {
     // Modify the output for puiw documentation.
@@ -516,6 +604,12 @@ add_filter('puiw_documentation', 'puiw_puiw_documentation', 10, 2);
 ```php
 /**
  * Filter related to puiw debug enabled.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L53)
  */
 function puiw_puiw_debug_enabled($arg1, $arg2) {
     // Modify the output for puiw debug enabled.
@@ -529,6 +623,12 @@ add_filter('puiw_debug_enabled', 'puiw_puiw_debug_enabled', 10, 2);
 ```php
 /**
  * Filter related to puiw get format weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L39)
  */
 function puiw_puiw_get_format_weight($arg1, $arg2) {
     // Modify the output for puiw get format weight.
@@ -542,6 +642,12 @@ add_filter('puiw_get_format_weight', 'puiw_puiw_get_format_weight', 10, 2);
 ```php
 /**
  * Filter related to puiw get date.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L81)
  */
 function puiw_puiw_get_date($arg1, $arg2) {
     // Modify the output for puiw get date.
@@ -555,6 +661,12 @@ add_filter('puiw_get_date', 'puiw_puiw_get_date', 10, 2);
 ```php
 /**
  * Filter related to puiw get store name.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L135)
  */
 function puiw_puiw_get_store_name($arg1, $arg2) {
     // Modify the output for puiw get store name.
@@ -568,6 +680,12 @@ add_filter('puiw_get_store_name', 'puiw_puiw_get_store_name', 10, 2);
 ```php
 /**
  * Filter related to puiw get store logo.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L166)
  */
 function puiw_puiw_get_store_logo($arg1, $arg2) {
     // Modify the output for puiw get store logo.
@@ -581,6 +699,12 @@ add_filter('puiw_get_store_logo', 'puiw_puiw_get_store_logo', 10, 2);
 ```php
 /**
  * Filter related to puiw get store website.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L183)
  */
 function puiw_puiw_get_store_website($arg1, $arg2) {
     // Modify the output for puiw get store website.
@@ -594,6 +718,12 @@ add_filter('puiw_get_store_website', 'puiw_puiw_get_store_website', 10, 2);
 ```php
 /**
  * Filter related to puiw get email subject.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L198)
  */
 function puiw_puiw_get_email_subject($arg1, $arg2) {
     // Modify the output for puiw get email subject.
@@ -607,6 +737,12 @@ add_filter('puiw_get_email_subject', 'puiw_puiw_get_email_subject', 10, 2);
 ```php
 /**
  * Filter related to puiw get email from name.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L215)
  */
 function puiw_puiw_get_email_from_name($arg1, $arg2) {
     // Modify the output for puiw get email from name.
@@ -620,6 +756,12 @@ add_filter('puiw_get_email_from_name', 'puiw_puiw_get_email_from_name', 10, 2);
 ```php
 /**
  * Filter related to puiw get email from address.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L232)
  */
 function puiw_puiw_get_email_from_address($arg1, $arg2) {
     // Modify the output for puiw get email from address.
@@ -633,6 +775,12 @@ add_filter('puiw_get_email_from_address', 'puiw_puiw_get_email_from_address', 10
 ```php
 /**
  * Filter related to puiw get store email.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L249)
  */
 function puiw_puiw_get_store_email($arg1, $arg2) {
     // Modify the output for puiw get store email.
@@ -646,6 +794,12 @@ add_filter('puiw_get_store_email', 'puiw_puiw_get_store_email', 10, 2);
 ```php
 /**
  * Filter related to puiw get store phone.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L265)
  */
 function puiw_puiw_get_store_phone($arg1, $arg2) {
     // Modify the output for puiw get store phone.
@@ -659,6 +813,12 @@ add_filter('puiw_get_store_phone', 'puiw_puiw_get_store_phone', 10, 2);
 ```php
 /**
  * Filter related to puiw get store national id.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L281)
  */
 function puiw_puiw_get_store_national_id($arg1, $arg2) {
     // Modify the output for puiw get store national id.
@@ -672,6 +832,12 @@ add_filter('puiw_get_store_national_id', 'puiw_puiw_get_store_national_id', 10, 
 ```php
 /**
  * Filter related to puiw get store registration number.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L297)
  */
 function puiw_puiw_get_store_registration_number($arg1, $arg2) {
     // Modify the output for puiw get store registration number.
@@ -685,6 +851,12 @@ add_filter('puiw_get_store_registration_number', 'puiw_puiw_get_store_registrati
 ```php
 /**
  * Filter related to puiw get store economical number.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L313)
  */
 function puiw_puiw_get_store_economical_number($arg1, $arg2) {
     // Modify the output for puiw get store economical number.
@@ -698,6 +870,12 @@ add_filter('puiw_get_store_economical_number', 'puiw_puiw_get_store_economical_n
 ```php
 /**
  * Filter related to puiw get show store national id.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L329)
  */
 function puiw_puiw_get_show_store_national_id($arg1, $arg2) {
     // Modify the output for puiw get show store national id.
@@ -711,6 +889,12 @@ add_filter('puiw_get_show_store_national_id', 'puiw_puiw_get_show_store_national
 ```php
 /**
  * Filter related to puiw get show store registration number.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L345)
  */
 function puiw_puiw_get_show_store_registration_number($arg1, $arg2) {
     // Modify the output for puiw get show store registration number.
@@ -724,6 +908,12 @@ add_filter('puiw_get_show_store_registration_number', 'puiw_puiw_get_show_store_
 ```php
 /**
  * Filter related to puiw get show store economical number.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L361)
  */
 function puiw_puiw_get_show_store_economical_number($arg1, $arg2) {
     // Modify the output for puiw get show store economical number.
@@ -737,6 +927,12 @@ add_filter('puiw_get_show_store_economical_number', 'puiw_puiw_get_show_store_ec
 ```php
 /**
  * Filter related to puiw get force persian numbers.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L377)
  */
 function puiw_puiw_get_force_persian_numbers($arg1, $arg2) {
     // Modify the output for puiw get force persian numbers.
@@ -750,6 +946,12 @@ add_filter('puiw_get_force_persian_numbers', 'puiw_puiw_get_force_persian_number
 ```php
 /**
  * Filter related to puiw get store address.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L394)
  */
 function puiw_puiw_get_store_address($arg1, $arg2) {
     // Modify the output for puiw get store address.
@@ -763,6 +965,12 @@ add_filter('puiw_get_store_address', 'puiw_puiw_get_store_address', 10, 2);
 ```php
 /**
  * Filter related to puiw get wc store address.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L427)
  */
 function puiw_puiw_get_wc_store_address($arg1, $arg2) {
     // Modify the output for puiw get wc store address.
@@ -776,6 +984,12 @@ add_filter('puiw_get_wc_store_address', 'puiw_puiw_get_wc_store_address', 10, 2)
 ```php
 /**
  * Filter related to puiw get store postcode.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L443)
  */
 function puiw_puiw_get_store_postcode($arg1, $arg2) {
     // Modify the output for puiw get store postcode.
@@ -789,6 +1003,12 @@ add_filter('puiw_get_store_postcode', 'puiw_puiw_get_store_postcode', 10, 2);
 ```php
 /**
  * Filter related to puiw get postal stickey label for store.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L619)
  */
 function puiw_puiw_get_postal_stickey_label_for_store($arg1, $arg2) {
     // Modify the output for puiw get postal stickey label for store.
@@ -802,6 +1022,12 @@ add_filter('puiw_get_postal_stickey_label_for_store', 'puiw_puiw_get_postal_stic
 ```php
 /**
  * Filter related to puiw get postal stickey label for customer.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L635)
  */
 function puiw_puiw_get_postal_stickey_label_for_customer($arg1, $arg2) {
     // Modify the output for puiw get postal stickey label for customer.
@@ -815,6 +1041,12 @@ add_filter('puiw_get_postal_stickey_label_for_customer', 'puiw_puiw_get_postal_s
 ```php
 /**
  * Filter related to puiw get show qr code id.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L651)
  */
 function puiw_puiw_get_show_qr_code_id($arg1, $arg2) {
     // Modify the output for puiw get show qr code id.
@@ -828,6 +1060,12 @@ add_filter('puiw_get_show_qr_code_id', 'puiw_puiw_get_show_qr_code_id', 10, 2);
 ```php
 /**
  * Filter related to puiw get postal qr code label for store.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L667)
  */
 function puiw_puiw_get_postal_qr_code_label_for_store($arg1, $arg2) {
     // Modify the output for puiw get postal qr code label for store.
@@ -841,6 +1079,12 @@ add_filter('puiw_get_postal_qr_code_label_for_store', 'puiw_puiw_get_postal_qr_c
 ```php
 /**
  * Filter related to puiw get postal qr code label for customer.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L683)
  */
 function puiw_puiw_get_postal_qr_code_label_for_customer($arg1, $arg2) {
     // Modify the output for puiw get postal qr code label for customer.
@@ -854,6 +1098,12 @@ add_filter('puiw_get_postal_qr_code_label_for_customer', 'puiw_puiw_get_postal_q
 ```php
 /**
  * Filter related to puiw get date shamsi.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L699)
  */
 function puiw_puiw_get_date_shamsi($arg1, $arg2) {
     // Modify the output for puiw get date shamsi.
@@ -867,6 +1117,12 @@ add_filter('puiw_get_date_shamsi', 'puiw_puiw_get_date_shamsi', 10, 2);
 ```php
 /**
  * Filter related to puiw show shipped date.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L715)
  */
 function puiw_puiw_show_shipped_date($arg1, $arg2) {
     // Modify the output for puiw show shipped date.
@@ -880,6 +1136,12 @@ add_filter('puiw_show_shipped_date', 'puiw_puiw_show_shipped_date', 10, 2);
 ```php
 /**
  * Filter related to puiw show shipping serial.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L731)
  */
 function puiw_puiw_show_shipping_serial($arg1, $arg2) {
     // Modify the output for puiw show shipping serial.
@@ -893,6 +1155,12 @@ add_filter('puiw_show_shipping_serial', 'puiw_puiw_show_shipping_serial', 10, 2)
 ```php
 /**
  * Filter related to puiw get disable wc dashboard.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L747)
  */
 function puiw_puiw_get_disable_wc_dashboard($arg1, $arg2) {
     // Modify the output for puiw get disable wc dashboard.
@@ -906,6 +1174,12 @@ add_filter('puiw_get_disable_wc_dashboard', 'puiw_puiw_get_disable_wc_dashboard'
 ```php
 /**
  * Filter related to puiw get allow quick shop.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L779)
  */
 function puiw_puiw_get_allow_quick_shop($arg1, $arg2) {
     // Modify the output for puiw get allow quick shop.
@@ -919,6 +1193,12 @@ add_filter('puiw_get_allow_quick_shop', 'puiw_puiw_get_allow_quick_shop', 10, 2)
 ```php
 /**
  * Filter related to puiw get allow pdf customer.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L811)
  */
 function puiw_puiw_get_allow_pdf_customer($arg1, $arg2) {
     // Modify the output for puiw get allow pdf customer.
@@ -932,6 +1212,12 @@ add_filter('puiw_get_allow_pdf_customer', 'puiw_puiw_get_allow_pdf_customer', 10
 ```php
 /**
  * Filter related to puiw get allow pdf guest.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L827)
  */
 function puiw_puiw_get_allow_pdf_guest($arg1, $arg2) {
     // Modify the output for puiw get allow pdf guest.
@@ -945,6 +1231,12 @@ add_filter('puiw_get_allow_pdf_guest', 'puiw_puiw_get_allow_pdf_guest', 10, 2);
 ```php
 /**
  * Filter related to puiw get pdf size.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L843)
  */
 function puiw_puiw_get_pdf_size($arg1, $arg2) {
     // Modify the output for puiw get pdf size.
@@ -958,6 +1250,12 @@ add_filter('puiw_get_pdf_size', 'puiw_puiw_get_pdf_size', 10, 2);
 ```php
 /**
  * Filter related to puiw get pdf orientation.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L859)
  */
 function puiw_puiw_get_pdf_orientation($arg1, $arg2) {
     // Modify the output for puiw get pdf orientation.
@@ -971,6 +1269,12 @@ add_filter('puiw_get_pdf_orientation', 'puiw_puiw_get_pdf_orientation', 10, 2);
 ```php
 /**
  * Filter related to puiw get custom css style.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L891)
  */
 function puiw_puiw_get_custom_css_style($arg1, $arg2) {
     // Modify the output for puiw get custom css style.
@@ -984,6 +1288,12 @@ add_filter('puiw_get_custom_css_style', 'puiw_puiw_get_custom_css_style', 10, 2)
 ```php
 /**
  * Filter related to puiw get pdf css style.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L907)
  */
 function puiw_puiw_get_pdf_css_style($arg1, $arg2) {
     // Modify the output for puiw get pdf css style.
@@ -997,6 +1307,12 @@ add_filter('puiw_get_pdf_css_style', 'puiw_puiw_get_pdf_css_style', 10, 2);
 ```php
 /**
  * Filter related to puiw get inventory css style.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L955)
  */
 function puiw_puiw_get_inventory_css_style($arg1, $arg2) {
     // Modify the output for puiw get inventory css style.
@@ -1010,6 +1326,12 @@ add_filter('puiw_get_inventory_css_style', 'puiw_puiw_get_inventory_css_style', 
 ```php
 /**
  * Filter related to puiw get template.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L974)
  */
 function puiw_puiw_get_template($arg1, $arg2) {
     // Modify the output for puiw get template.
@@ -1023,6 +1345,12 @@ add_filter('puiw_get_template', 'puiw_puiw_get_template', 10, 2);
 ```php
 /**
  * Filter related to puiw get theme color.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L990)
  */
 function puiw_puiw_get_theme_color($arg1, $arg2) {
     // Modify the output for puiw get theme color.
@@ -1036,6 +1364,12 @@ add_filter('puiw_get_theme_color', 'puiw_puiw_get_theme_color', 10, 2);
 ```php
 /**
  * Filter related to puiw get theme color2.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1006)
  */
 function puiw_puiw_get_theme_color2($arg1, $arg2) {
     // Modify the output for puiw get theme color2.
@@ -1049,6 +1383,12 @@ add_filter('puiw_get_theme_color2', 'puiw_puiw_get_theme_color2', 10, 2);
 ```php
 /**
  * Filter related to puiw get theme color3.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1022)
  */
 function puiw_puiw_get_theme_color3($arg1, $arg2) {
     // Modify the output for puiw get theme color3.
@@ -1062,6 +1402,12 @@ add_filter('puiw_get_theme_color3', 'puiw_puiw_get_theme_color3', 10, 2);
 ```php
 /**
  * Filter related to puiw get font size.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1105)
  */
 function puiw_puiw_get_font_size($arg1, $arg2) {
     // Modify the output for puiw get font size.
@@ -1075,6 +1421,12 @@ add_filter('puiw_get_font_size', 'puiw_puiw_get_font_size', 10, 2);
 ```php
 /**
  * Filter related to puiw get pdf font.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1137)
  */
 function puiw_puiw_get_pdf_font($arg1, $arg2) {
     // Modify the output for puiw get pdf font.
@@ -1088,6 +1440,12 @@ add_filter('puiw_get_pdf_font', 'puiw_puiw_get_pdf_font', 10, 2);
 ```php
 /**
  * Filter related to puiw get signature.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1185)
  */
 function puiw_puiw_get_signature($arg1, $arg2) {
     // Modify the output for puiw get signature.
@@ -1101,6 +1459,12 @@ add_filter('puiw_get_signature', 'puiw_puiw_get_signature', 10, 2);
 ```php
 /**
  * Filter related to puiw get show signatures.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1201)
  */
 function puiw_puiw_get_show_signatures($arg1, $arg2) {
     // Modify the output for puiw get show signatures.
@@ -1114,6 +1478,12 @@ add_filter('puiw_get_show_signatures', 'puiw_puiw_get_show_signatures', 10, 2);
 ```php
 /**
  * Filter related to puiw get watermark.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1217)
  */
 function puiw_puiw_get_watermark($arg1, $arg2) {
     // Modify the output for puiw get watermark.
@@ -1127,6 +1497,12 @@ add_filter('puiw_get_watermark', 'puiw_puiw_get_watermark', 10, 2);
 ```php
 /**
  * Filter related to puiw get watermark opacity.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1233)
  */
 function puiw_puiw_get_watermark_opacity($arg1, $arg2) {
     // Modify the output for puiw get watermark opacity.
@@ -1140,6 +1516,12 @@ add_filter('puiw_get_watermark_opacity', 'puiw_puiw_get_watermark_opacity', 10, 
 ```php
 /**
  * Filter related to puiw get watermark blend.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1249)
  */
 function puiw_puiw_get_watermark_blend($arg1, $arg2) {
     // Modify the output for puiw get watermark blend.
@@ -1153,6 +1535,12 @@ add_filter('puiw_get_watermark_blend', 'puiw_puiw_get_watermark_blend', 10, 2);
 ```php
 /**
  * Filter related to puiw get shelf number id.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1281)
  */
 function puiw_puiw_get_shelf_number_id($arg1, $arg2) {
     // Modify the output for puiw get shelf number id.
@@ -1166,6 +1554,12 @@ add_filter('puiw_get_shelf_number_id', 'puiw_puiw_get_shelf_number_id', 10, 2);
 ```php
 /**
  * Filter related to puiw get show discount precent.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1378)
  */
 function puiw_puiw_get_show_discount_precent($arg1, $arg2) {
     // Modify the output for puiw get show discount precent.
@@ -1179,6 +1573,12 @@ add_filter('puiw_get_show_discount_precent', 'puiw_puiw_get_show_discount_precen
 ```php
 /**
  * Filter related to puiw get price inventory report.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1458)
  */
 function puiw_puiw_get_price_inventory_report($arg1, $arg2) {
     // Modify the output for puiw get price inventory report.
@@ -1192,6 +1592,12 @@ add_filter('puiw_get_price_inventory_report', 'puiw_puiw_get_price_inventory_rep
 ```php
 /**
  * Filter related to puiw get show customer address.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1490)
  */
 function puiw_puiw_get_show_customer_address($arg1, $arg2) {
     // Modify the output for puiw get show customer address.
@@ -1205,6 +1611,12 @@ add_filter('puiw_get_show_customer_address', 'puiw_puiw_get_show_customer_addres
 ```php
 /**
  * Filter related to puiw get show customer phone.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1506)
  */
 function puiw_puiw_get_show_customer_phone($arg1, $arg2) {
     // Modify the output for puiw get show customer phone.
@@ -1218,6 +1630,12 @@ add_filter('puiw_get_show_customer_phone', 'puiw_puiw_get_show_customer_phone', 
 ```php
 /**
  * Filter related to puiw get show customer email.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1522)
  */
 function puiw_puiw_get_show_customer_email($arg1, $arg2) {
     // Modify the output for puiw get show customer email.
@@ -1231,6 +1649,12 @@ add_filter('puiw_get_show_customer_email', 'puiw_puiw_get_show_customer_email', 
 ```php
 /**
  * Filter related to puiw get show payment method.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1554)
  */
 function puiw_puiw_get_show_payment_method($arg1, $arg2) {
     // Modify the output for puiw get show payment method.
@@ -1244,6 +1668,12 @@ add_filter('puiw_get_show_payment_method', 'puiw_puiw_get_show_payment_method', 
 ```php
 /**
  * Filter related to puiw get show shipping method.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1570)
  */
 function puiw_puiw_get_show_shipping_method($arg1, $arg2) {
     // Modify the output for puiw get show shipping method.
@@ -1257,6 +1687,12 @@ add_filter('puiw_get_show_shipping_method', 'puiw_puiw_get_show_shipping_method'
 ```php
 /**
  * Filter related to puiw get show shipping address.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1586)
  */
 function puiw_puiw_get_show_shipping_address($arg1, $arg2) {
     // Modify the output for puiw get show shipping address.
@@ -1270,6 +1706,12 @@ add_filter('puiw_get_show_shipping_address', 'puiw_puiw_get_show_shipping_addres
 ```php
 /**
  * Filter related to puiw get address display method.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1602)
  */
 function puiw_puiw_get_address_display_method($arg1, $arg2) {
     // Modify the output for puiw get address display method.
@@ -1283,6 +1725,12 @@ add_filter('puiw_get_address_display_method', 'puiw_puiw_get_address_display_met
 ```php
 /**
  * Filter related to puiw get show transaction ref id.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1618)
  */
 function puiw_puiw_get_show_transaction_ref_id($arg1, $arg2) {
     // Modify the output for puiw get show transaction ref id.
@@ -1296,6 +1744,12 @@ add_filter('puiw_get_show_transaction_ref_id', 'puiw_puiw_get_show_transaction_r
 ```php
 /**
  * Filter related to puiw get show paid date.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1634)
  */
 function puiw_puiw_get_show_paid_date($arg1, $arg2) {
     // Modify the output for puiw get show paid date.
@@ -1309,6 +1763,12 @@ add_filter('puiw_get_show_paid_date', 'puiw_puiw_get_show_paid_date', 10, 2);
 ```php
 /**
  * Filter related to puiw get show shipping date.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1682)
  */
 function puiw_puiw_get_show_shipping_date($arg1, $arg2) {
     // Modify the output for puiw get show shipping date.
@@ -1322,6 +1782,12 @@ add_filter('puiw_get_show_shipping_date', 'puiw_puiw_get_show_shipping_date', 10
 ```php
 /**
  * Filter related to puiw get show user uin.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1811)
  */
 function puiw_puiw_get_show_user_uin($arg1, $arg2) {
     // Modify the output for puiw get show user uin.
@@ -1335,6 +1801,12 @@ add_filter('puiw_get_show_user_uin', 'puiw_puiw_get_show_user_uin', 10, 2);
 ```php
 /**
  * Filter related to puiw get show shipping ref id.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1827)
  */
 function puiw_puiw_get_show_shipping_ref_id($arg1, $arg2) {
     // Modify the output for puiw get show shipping ref id.
@@ -1348,6 +1820,12 @@ add_filter('puiw_get_show_shipping_ref_id', 'puiw_puiw_get_show_shipping_ref_id'
 ```php
 /**
  * Filter related to puiw get show price template.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1843)
  */
 function puiw_puiw_get_show_price_template($arg1, $arg2) {
     // Modify the output for puiw get show price template.
@@ -1361,6 +1839,12 @@ add_filter('puiw_get_show_price_template', 'puiw_puiw_get_show_price_template', 
 ```php
 /**
  * Filter related to puiw get show tax display.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1859)
  */
 function puiw_puiw_get_show_tax_display($arg1, $arg2) {
     // Modify the output for puiw get show tax display.
@@ -1374,6 +1858,12 @@ add_filter('puiw_get_show_tax_display', 'puiw_puiw_get_show_tax_display', 10, 2)
 ```php
 /**
  * Filter related to puiw get show coupons code at totals.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1875)
  */
 function puiw_puiw_get_show_coupons_code_at_totals($arg1, $arg2) {
     // Modify the output for puiw get show coupons code at totals.
@@ -1387,6 +1877,12 @@ add_filter('puiw_get_show_coupons_code_at_totals', 'puiw_puiw_get_show_coupons_c
 ```php
 /**
  * Filter related to puiw get show coupons description at totals.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1891)
  */
 function puiw_puiw_get_show_coupons_description_at_totals($arg1, $arg2) {
     // Modify the output for puiw get show coupons description at totals.
@@ -1400,6 +1896,12 @@ add_filter('puiw_get_show_coupons_description_at_totals', 'puiw_puiw_get_show_co
 ```php
 /**
  * Filter related to puiw get show coupons discount at totals.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1907)
  */
 function puiw_puiw_get_show_coupons_discount_at_totals($arg1, $arg2) {
     // Modify the output for puiw get show coupons discount at totals.
@@ -1413,6 +1915,12 @@ add_filter('puiw_get_show_coupons_discount_at_totals', 'puiw_puiw_get_show_coupo
 ```php
 /**
  * Filter related to puiw get show coupons amount at totals.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1923)
  */
 function puiw_puiw_get_show_coupons_amount_at_totals($arg1, $arg2) {
     // Modify the output for puiw get show coupons amount at totals.
@@ -1426,6 +1934,12 @@ add_filter('puiw_get_show_coupons_amount_at_totals', 'puiw_puiw_get_show_coupons
 ```php
 /**
  * Filter related to puiw get show discount calc.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1939)
  */
 function puiw_puiw_get_show_discount_calc($arg1, $arg2) {
     // Modify the output for puiw get show discount calc.
@@ -1439,6 +1953,12 @@ add_filter('puiw_get_show_discount_calc', 'puiw_puiw_get_show_discount_calc', 10
 ```php
 /**
  * Filter related to puiw get show discount display.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1955)
  */
 function puiw_puiw_get_show_discount_display($arg1, $arg2) {
     // Modify the output for puiw get show discount display.
@@ -1452,6 +1972,12 @@ add_filter('puiw_get_show_discount_display', 'puiw_puiw_get_show_discount_displa
 ```php
 /**
  * Filter related to puiw get woosb show bundles.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L2035)
  */
 function puiw_puiw_get_woosb_show_bundles($arg1, $arg2) {
     // Modify the output for puiw get woosb show bundles.
@@ -1465,6 +1991,12 @@ add_filter('puiw_get_woosb_show_bundles', 'puiw_puiw_get_woosb_show_bundles', 10
 ```php
 /**
  * Filter related to puiw get woosb show bundles subtitle.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L2051)
  */
 function puiw_puiw_get_woosb_show_bundles_subtitle($arg1, $arg2) {
     // Modify the output for puiw get woosb show bundles subtitle.
@@ -1478,6 +2010,12 @@ add_filter('puiw_get_woosb_show_bundles_subtitle', 'puiw_puiw_get_woosb_show_bun
 ```php
 /**
  * Filter related to puiw get woosb show bundled subtitle.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L2083)
  */
 function puiw_puiw_get_woosb_show_bundled_subtitle($arg1, $arg2) {
     // Modify the output for puiw get woosb show bundled subtitle.
@@ -1491,6 +2029,12 @@ add_filter('puiw_get_woosb_show_bundled_subtitle', 'puiw_puiw_get_woosb_show_bun
 ```php
 /**
  * Filter related to puiw get woosb show bundled hierarchy.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L2099)
  */
 function puiw_puiw_get_woosb_show_bundled_hierarchy($arg1, $arg2) {
     // Modify the output for puiw get woosb show bundled hierarchy.
@@ -1504,6 +2048,12 @@ add_filter('puiw_get_woosb_show_bundled_hierarchy', 'puiw_puiw_get_woosb_show_bu
 ```php
 /**
  * Filter related to puiw get woosb bundled subtitle prefix.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L2115)
  */
 function puiw_puiw_get_woosb_bundled_subtitle_prefix($arg1, $arg2) {
     // Modify the output for puiw get woosb bundled subtitle prefix.
@@ -1517,6 +2067,12 @@ add_filter('puiw_get_woosb_bundled_subtitle_prefix', 'puiw_puiw_get_woosb_bundle
 ```php
 /**
  * Filter related to puiw get woosb bundles subtitle prefix.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L2131)
  */
 function puiw_puiw_get_woosb_bundles_subtitle_prefix($arg1, $arg2) {
     // Modify the output for puiw get woosb bundles subtitle prefix.
@@ -1530,6 +2086,12 @@ add_filter('puiw_get_woosb_bundles_subtitle_prefix', 'puiw_puiw_get_woosb_bundle
 ```php
 /**
  * Filter related to puiw get items sorting.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L2147)
  */
 function puiw_puiw_get_items_sorting($arg1, $arg2) {
     // Modify the output for puiw get items sorting.
@@ -1543,6 +2105,12 @@ add_filter('puiw_get_items_sorting', 'puiw_puiw_get_items_sorting', 10, 2);
 ```php
 /**
  * Filter related to puiw get default dynamic params.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L294)
  */
 function puiw_puiw_get_default_dynamic_params($arg1, $arg2) {
     // Modify the output for puiw get default dynamic params.
@@ -1556,6 +2124,12 @@ add_filter('puiw_get_default_dynamic_params', 'puiw_puiw_get_default_dynamic_par
 ```php
 /**
  * Filter related to puiw get template dir url.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1671)
  */
 function puiw_puiw_get_template_dir_url($arg1, $arg2) {
     // Modify the output for puiw get template dir url.
@@ -1569,6 +2143,12 @@ add_filter('puiw_get_template_dir_url', 'puiw_puiw_get_template_dir_url', 10, 2)
 ```php
 /**
  * Filter related to puiw get template dir path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1666)
  */
 function puiw_puiw_get_template_dir_path($arg1, $arg2) {
     // Modify the output for puiw get template dir path.
@@ -1582,6 +2162,12 @@ add_filter('puiw_get_template_dir_path', 'puiw_puiw_get_template_dir_path', 10, 
 ```php
 /**
  * Filter related to puiw get template dir path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1666)
  */
 function puiw_puiw_get_template_dir_path($arg1, $arg2) {
     // Modify the output for puiw get template dir path.
@@ -1595,6 +2181,12 @@ add_filter('puiw_get_template_dir_path', 'puiw_puiw_get_template_dir_path', 10, 
 ```php
 /**
  * Filter related to puiw generate pdf page size.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L958)
  */
 function puiw_puiw_generate_pdf_page_size($arg1, $arg2) {
     // Modify the output for puiw generate pdf page size.
@@ -1608,6 +2200,12 @@ add_filter('puiw_generate_pdf_page_size', 'puiw_puiw_generate_pdf_page_size', 10
 ```php
 /**
  * Filter related to puiw create pdf Mpdf options.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L969)
  */
 function puiw_puiw_create_pdf_Mpdf_options($arg1, $arg2) {
     // Modify the output for puiw create pdf Mpdf options.
@@ -1621,6 +2219,12 @@ add_filter('puiw_create_pdf_Mpdf_options', 'puiw_puiw_create_pdf_Mpdf_options', 
 ```php
 /**
  * Filter related to puiw generate pdf title of pdf.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1171)
  */
 function puiw_puiw_generate_pdf_title_of_pdf($arg1, $arg2) {
     // Modify the output for puiw generate pdf title of pdf.
@@ -1634,6 +2238,12 @@ add_filter('puiw_generate_pdf_title_of_pdf', 'puiw_puiw_generate_pdf_title_of_pd
 ```php
 /**
  * Filter related to puiw generate pdf watermark img.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1009)
  */
 function puiw_puiw_generate_pdf_watermark_img($arg1, $arg2) {
     // Modify the output for puiw generate pdf watermark img.
@@ -1647,6 +2257,12 @@ add_filter('puiw_generate_pdf_watermark_img', 'puiw_puiw_generate_pdf_watermark_
 ```php
 /**
  * Filter related to puiw generate pdf watermark alpha.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1010)
  */
 function puiw_puiw_generate_pdf_watermark_alpha($arg1, $arg2) {
     // Modify the output for puiw generate pdf watermark alpha.
@@ -1660,6 +2276,12 @@ add_filter('puiw_generate_pdf_watermark_alpha', 'puiw_puiw_generate_pdf_watermar
 ```php
 /**
  * Filter related to puiw generate pdf watermark size.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1011)
  */
 function puiw_puiw_generate_pdf_watermark_size($arg1, $arg2) {
     // Modify the output for puiw generate pdf watermark size.
@@ -1673,6 +2295,12 @@ add_filter('puiw_generate_pdf_watermark_size', 'puiw_puiw_generate_pdf_watermark
 ```php
 /**
  * Filter related to puiw generate pdf watermark position.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1012)
  */
 function puiw_puiw_generate_pdf_watermark_position($arg1, $arg2) {
     // Modify the output for puiw generate pdf watermark position.
@@ -1686,6 +2314,12 @@ add_filter('puiw_generate_pdf_watermark_position', 'puiw_puiw_generate_pdf_water
 ```php
 /**
  * Filter related to puiw generate pdf watermark show.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1014)
  */
 function puiw_puiw_generate_pdf_watermark_show($arg1, $arg2) {
     // Modify the output for puiw generate pdf watermark show.
@@ -1699,6 +2333,12 @@ add_filter('puiw_generate_pdf_watermark_show', 'puiw_puiw_generate_pdf_watermark
 ```php
 /**
  * Filter related to puiw get export pdf name.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1200)
  */
 function puiw_puiw_get_export_pdf_name($arg1, $arg2) {
     // Modify the output for puiw get export pdf name.
@@ -1712,6 +2352,12 @@ add_filter('puiw_get_export_pdf_name', 'puiw_puiw_get_export_pdf_name', 10, 2);
 ```php
 /**
  * Filter related to puiw get default mail pdf temp path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1205)
  */
 function puiw_puiw_get_default_mail_pdf_temp_path($arg1, $arg2) {
     // Modify the output for puiw get default mail pdf temp path.
@@ -1725,6 +2371,12 @@ add_filter('puiw_get_default_mail_pdf_temp_path', 'puiw_puiw_get_default_mail_pd
 ```php
 /**
  * Filter related to puiw get default mail pdf temp name.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1206)
  */
 function puiw_puiw_get_default_mail_pdf_temp_name($arg1, $arg2) {
     // Modify the output for puiw get default mail pdf temp name.
@@ -1738,6 +2390,12 @@ add_filter('puiw_get_default_mail_pdf_temp_name', 'puiw_puiw_get_default_mail_pd
 ```php
 /**
  * Filter related to puiw get template dir path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1666)
  */
 function puiw_puiw_get_template_dir_path($arg1, $arg2) {
     // Modify the output for puiw get template dir path.
@@ -1751,6 +2409,12 @@ add_filter('puiw_get_template_dir_path', 'puiw_puiw_get_template_dir_path', 10, 
 ```php
 /**
  * Filter related to puiw create slips pdf Mpdf options.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1145)
  */
 function puiw_puiw_create_slips_pdf_Mpdf_options($arg1, $arg2) {
     // Modify the output for puiw create slips pdf Mpdf options.
@@ -1764,6 +2428,12 @@ add_filter('puiw_create_slips_pdf_Mpdf_options', 'puiw_puiw_create_slips_pdf_Mpd
 ```php
 /**
  * Filter related to puiw generate pdf title of pdf.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1171)
  */
 function puiw_puiw_generate_pdf_title_of_pdf($arg1, $arg2) {
     // Modify the output for puiw generate pdf title of pdf.
@@ -1777,6 +2447,12 @@ add_filter('puiw_generate_pdf_title_of_pdf', 'puiw_puiw_generate_pdf_title_of_pd
 ```php
 /**
  * Filter related to puiw get export pdf name.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1200)
  */
 function puiw_puiw_get_export_pdf_name($arg1, $arg2) {
     // Modify the output for puiw get export pdf name.
@@ -1790,6 +2466,12 @@ add_filter('puiw_get_export_pdf_name', 'puiw_puiw_get_export_pdf_name', 10, 2);
 ```php
 /**
  * Filter related to puiw get default mail pdf temp path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1205)
  */
 function puiw_puiw_get_default_mail_pdf_temp_path($arg1, $arg2) {
     // Modify the output for puiw get default mail pdf temp path.
@@ -1803,6 +2485,12 @@ add_filter('puiw_get_default_mail_pdf_temp_path', 'puiw_puiw_get_default_mail_pd
 ```php
 /**
  * Filter related to puiw get default mail pdf temp name.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1206)
  */
 function puiw_puiw_get_default_mail_pdf_temp_name($arg1, $arg2) {
     // Modify the output for puiw get default mail pdf temp name.
@@ -1816,6 +2504,12 @@ add_filter('puiw_get_default_mail_pdf_temp_name', 'puiw_puiw_get_default_mail_pd
 ```php
 /**
  * Filter related to puiw printslips create html options.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1222)
  */
 function puiw_puiw_printslips_create_html_options($arg1, $arg2) {
     // Modify the output for puiw printslips create html options.
@@ -1829,6 +2523,12 @@ add_filter('puiw_printslips_create_html_options', 'puiw_puiw_printslips_create_h
 ```php
 /**
  * Filter related to puiw get template dir path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1666)
  */
 function puiw_puiw_get_template_dir_path($arg1, $arg2) {
     // Modify the output for puiw get template dir path.
@@ -1842,6 +2542,12 @@ add_filter('puiw_get_template_dir_path', 'puiw_puiw_get_template_dir_path', 10, 
 ```php
 /**
  * Filter related to puiw get template dir url.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1671)
  */
 function puiw_puiw_get_template_dir_url($arg1, $arg2) {
     // Modify the output for puiw get template dir url.
@@ -1855,6 +2561,12 @@ add_filter('puiw_get_template_dir_url', 'puiw_puiw_get_template_dir_url', 10, 2)
 ```php
 /**
  * Filter related to puiw printslips HTML body.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1297)
  */
 function puiw_puiw_printslips_HTML_body($arg1, $arg2) {
     // Modify the output for puiw printslips HTML body.
@@ -1868,6 +2580,12 @@ add_filter('puiw_printslips_HTML_body', 'puiw_puiw_printslips_HTML_body', 10, 2)
 ```php
 /**
  * Filter related to puiw printslips HTML extrahead.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1298)
  */
 function puiw_puiw_printslips_HTML_extrahead($arg1, $arg2) {
     // Modify the output for puiw printslips HTML extrahead.
@@ -1881,6 +2599,12 @@ add_filter('puiw_printslips_HTML_extrahead', 'puiw_puiw_printslips_HTML_extrahea
 ```php
 /**
  * Filter related to puiw printslips HTML title.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1299)
  */
 function puiw_puiw_printslips_HTML_title($arg1, $arg2) {
     // Modify the output for puiw printslips HTML title.
@@ -1894,6 +2618,12 @@ add_filter('puiw_printslips_HTML_title', 'puiw_puiw_printslips_HTML_title', 10, 
 ```php
 /**
  * Filter related to puiw printslips HTML style.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1300)
  */
 function puiw_puiw_printslips_HTML_style($arg1, $arg2) {
     // Modify the output for puiw printslips HTML style.
@@ -1907,6 +2637,12 @@ add_filter('puiw_printslips_HTML_style', 'puiw_puiw_printslips_HTML_style', 10, 
 ```php
 /**
  * Filter related to puiw printslips create html total weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1375)
  */
 function puiw_puiw_printslips_create_html_total_weight($arg1, $arg2) {
     // Modify the output for puiw printslips create html total weight.
@@ -1920,6 +2656,12 @@ add_filter('puiw_printslips_create_html_total_weight', 'puiw_puiw_printslips_cre
 ```php
 /**
  * Filter related to puiw printslips create html item row metas.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1382)
  */
 function puiw_puiw_printslips_create_html_item_row_metas($arg1, $arg2) {
     // Modify the output for puiw printslips create html item row metas.
@@ -1933,6 +2675,12 @@ add_filter('puiw_printslips_create_html_item_row_metas', 'puiw_puiw_printslips_c
 ```php
 /**
  * Filter related to puiw printslips create html options {$key} value.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1396)
  */
 function puiw_puiw_printslips_create_html_options_{$key}_value($arg1, $arg2) {
     // Modify the output for puiw printslips create html options {$key} value.
@@ -1946,6 +2694,12 @@ add_filter('puiw_printslips_create_html_options_{$key}_value', 'puiw_puiw_prints
 ```php
 /**
  * Filter related to puiw printslips return html minfied.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1406)
  */
 function puiw_puiw_printslips_return_html_minfied($arg1, $arg2) {
     // Modify the output for puiw printslips return html minfied.
@@ -1959,6 +2713,12 @@ add_filter('puiw_printslips_return_html_minfied', 'puiw_puiw_printslips_return_h
 ```php
 /**
  * Filter related to puiw printslips return html.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1412)
  */
 function puiw_puiw_printslips_return_html($arg1, $arg2) {
     // Modify the output for puiw printslips return html.
@@ -1972,6 +2732,12 @@ add_filter('puiw_printslips_return_html', 'puiw_puiw_printslips_return_html', 10
 ```php
 /**
  * Filter related to puiw printinventory create html options.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1426)
  */
 function puiw_puiw_printinventory_create_html_options($arg1, $arg2) {
     // Modify the output for puiw printinventory create html options.
@@ -1985,6 +2751,12 @@ add_filter('puiw_printinventory_create_html_options', 'puiw_puiw_printinventory_
 ```php
 /**
  * Filter related to puiw get template dir path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1666)
  */
 function puiw_puiw_get_template_dir_path($arg1, $arg2) {
     // Modify the output for puiw get template dir path.
@@ -1998,6 +2770,12 @@ add_filter('puiw_get_template_dir_path', 'puiw_puiw_get_template_dir_path', 10, 
 ```php
 /**
  * Filter related to puiw get template dir url.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1671)
  */
 function puiw_puiw_get_template_dir_url($arg1, $arg2) {
     // Modify the output for puiw get template dir url.
@@ -2011,6 +2789,12 @@ add_filter('puiw_get_template_dir_url', 'puiw_puiw_get_template_dir_url', 10, 2)
 ```php
 /**
  * Filter related to puiw printinventory HTML body.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1472)
  */
 function puiw_puiw_printinventory_HTML_body($arg1, $arg2) {
     // Modify the output for puiw printinventory HTML body.
@@ -2024,6 +2808,12 @@ add_filter('puiw_printinventory_HTML_body', 'puiw_puiw_printinventory_HTML_body'
 ```php
 /**
  * Filter related to puiw printinventory HTML extrahead.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1473)
  */
 function puiw_puiw_printinventory_HTML_extrahead($arg1, $arg2) {
     // Modify the output for puiw printinventory HTML extrahead.
@@ -2037,6 +2827,12 @@ add_filter('puiw_printinventory_HTML_extrahead', 'puiw_puiw_printinventory_HTML_
 ```php
 /**
  * Filter related to puiw printinventory HTML title.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1474)
  */
 function puiw_puiw_printinventory_HTML_title($arg1, $arg2) {
     // Modify the output for puiw printinventory HTML title.
@@ -2050,6 +2846,12 @@ add_filter('puiw_printinventory_HTML_title', 'puiw_puiw_printinventory_HTML_titl
 ```php
 /**
  * Filter related to puiw printinventory HTML style.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1475)
  */
 function puiw_puiw_printinventory_HTML_style($arg1, $arg2) {
     // Modify the output for puiw printinventory HTML style.
@@ -2063,6 +2865,12 @@ add_filter('puiw_printinventory_HTML_style', 'puiw_puiw_printinventory_HTML_styl
 ```php
 /**
  * Filter related to puiw printinventory create html total weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1555)
  */
 function puiw_puiw_printinventory_create_html_total_weight($arg1, $arg2) {
     // Modify the output for puiw printinventory create html total weight.
@@ -2076,6 +2884,12 @@ add_filter('puiw_printinventory_create_html_total_weight', 'puiw_puiw_printinven
 ```php
 /**
  * Filter related to puiw printinventory create html item row metas.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1562)
  */
 function puiw_puiw_printinventory_create_html_item_row_metas($arg1, $arg2) {
     // Modify the output for puiw printinventory create html item row metas.
@@ -2089,6 +2903,12 @@ add_filter('puiw_printinventory_create_html_item_row_metas', 'puiw_puiw_printinv
 ```php
 /**
  * Filter related to puiw printinventory create html options {$key} value.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1576)
  */
 function puiw_puiw_printinventory_create_html_options_{$key}_value($arg1, $arg2) {
     // Modify the output for puiw printinventory create html options {$key} value.
@@ -2102,6 +2922,12 @@ add_filter('puiw_printinventory_create_html_options_{$key}_value', 'puiw_puiw_pr
 ```php
 /**
  * Filter related to puiw printinventory return html minfied.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1584)
  */
 function puiw_puiw_printinventory_return_html_minfied($arg1, $arg2) {
     // Modify the output for puiw printinventory return html minfied.
@@ -2115,6 +2941,12 @@ add_filter('puiw_printinventory_return_html_minfied', 'puiw_puiw_printinventory_
 ```php
 /**
  * Filter related to puiw printinventory return html.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1589)
  */
 function puiw_puiw_printinventory_return_html($arg1, $arg2) {
     // Modify the output for puiw printinventory return html.
@@ -2128,6 +2960,12 @@ add_filter('puiw_printinventory_return_html', 'puiw_puiw_printinventory_return_h
 ```php
 /**
  * Filter related to puiw get template dir path.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1666)
  */
 function puiw_puiw_get_template_dir_path($arg1, $arg2) {
     // Modify the output for puiw get template dir path.
@@ -2141,6 +2979,12 @@ add_filter('puiw_get_template_dir_path', 'puiw_puiw_get_template_dir_path', 10, 
 ```php
 /**
  * Filter related to puiw get template dir url.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1671)
  */
 function puiw_puiw_get_template_dir_url($arg1, $arg2) {
     // Modify the output for puiw get template dir url.
@@ -2154,6 +2998,12 @@ add_filter('puiw_get_template_dir_url', 'puiw_puiw_get_template_dir_url', 10, 2)
 ```php
 /**
  * Filter related to puiw return pdf total prices as single price.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1894)
  */
 function puiw_puiw_return_pdf_total_prices_as_single_price($arg1, $arg2) {
     // Modify the output for puiw return pdf total prices as single price.
@@ -2167,6 +3017,12 @@ add_filter('puiw_return_pdf_total_prices_as_single_price', 'puiw_puiw_return_pdf
 ```php
 /**
  * Filter related to puiw parse pdf template.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L2161)
  */
 function puiw_puiw_parse_pdf_template($arg1, $arg2) {
     // Modify the output for puiw parse pdf template.
@@ -2180,6 +3036,12 @@ add_filter('puiw_parse_pdf_template', 'puiw_puiw_parse_pdf_template', 10, 2);
 ```php
 /**
  * Filter related to puiw debug enabled.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L53)
  */
 function puiw_puiw_debug_enabled($arg1, $arg2) {
     // Modify the output for puiw debug enabled.
@@ -2193,6 +3055,12 @@ add_filter('puiw_debug_enabled', 'puiw_puiw_debug_enabled', 10, 2);
 ```php
 /**
  * Filter related to woocommerce get sections .
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L78)
  */
 function puiw_woocommerce_get_sections_($arg1, $arg2) {
     // Modify the output for woocommerce get sections .
@@ -2206,6 +3074,12 @@ add_filter('woocommerce_get_sections_', 'puiw_woocommerce_get_sections_', 10, 2)
 ```php
 /**
  * Filter related to puiw setting section {$current section}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1293)
  */
 function puiw_puiw_setting_section_{$current_section}($arg1, $arg2) {
     // Modify the output for puiw setting section {$current section}.
@@ -2219,6 +3093,12 @@ add_filter('puiw_setting_section_{$current_section}', 'puiw_puiw_setting_section
 ```php
 /**
  * Filter related to puiw setting section {$current section}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1293)
  */
 function puiw_puiw_setting_section_{$current_section}($arg1, $arg2) {
     // Modify the output for puiw setting section {$current section}.
@@ -2232,6 +3112,12 @@ add_filter('puiw_setting_section_{$current_section}', 'puiw_puiw_setting_section
 ```php
 /**
  * Filter related to puiw setting section {$current section}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1293)
  */
 function puiw_puiw_setting_section_{$current_section}($arg1, $arg2) {
     // Modify the output for puiw setting section {$current section}.
@@ -2245,6 +3131,12 @@ add_filter('puiw_setting_section_{$current_section}', 'puiw_puiw_setting_section
 ```php
 /**
  * Filter related to puiw setting section {$current section}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1293)
  */
 function puiw_puiw_setting_section_{$current_section}($arg1, $arg2) {
     // Modify the output for puiw setting section {$current section}.
@@ -2258,6 +3150,12 @@ add_filter('puiw_setting_section_{$current_section}', 'puiw_puiw_setting_section
 ```php
 /**
  * Filter related to puiw setting section {$current section}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1293)
  */
 function puiw_puiw_setting_section_{$current_section}($arg1, $arg2) {
     // Modify the output for puiw setting section {$current section}.
@@ -2271,6 +3169,12 @@ add_filter('puiw_setting_section_{$current_section}', 'puiw_puiw_setting_section
 ```php
 /**
  * Filter related to puiw setting section {$current section}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1293)
  */
 function puiw_puiw_setting_section_{$current_section}($arg1, $arg2) {
     // Modify the output for puiw setting section {$current section}.
@@ -2284,6 +3188,12 @@ add_filter('puiw_setting_section_{$current_section}', 'puiw_puiw_setting_section
 ```php
 /**
  * Filter related to puiw setting section {$current section}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1293)
  */
 function puiw_puiw_setting_section_{$current_section}($arg1, $arg2) {
     // Modify the output for puiw setting section {$current section}.
@@ -2297,6 +3207,12 @@ add_filter('puiw_setting_section_{$current_section}', 'puiw_puiw_setting_section
 ```php
 /**
  * Filter related to puiw setting section {$current section}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1293)
  */
 function puiw_puiw_setting_section_{$current_section}($arg1, $arg2) {
     // Modify the output for puiw setting section {$current section}.
@@ -2310,6 +3226,12 @@ add_filter('puiw_setting_section_{$current_section}', 'puiw_puiw_setting_section
 ```php
 /**
  * Filter related to puiw setting section {$current section}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1293)
  */
 function puiw_puiw_setting_section_{$current_section}($arg1, $arg2) {
     // Modify the output for puiw setting section {$current section}.
@@ -2323,6 +3245,12 @@ add_filter('puiw_setting_section_{$current_section}', 'puiw_puiw_setting_section
 ```php
 /**
  * Filter related to puiw setting section {$current section}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1293)
  */
 function puiw_puiw_setting_section_{$current_section}($arg1, $arg2) {
     // Modify the output for puiw setting section {$current section}.
@@ -2336,6 +3264,12 @@ add_filter('puiw_setting_section_{$current_section}', 'puiw_puiw_setting_section
 ```php
 /**
  * Filter related to puiw setting section default.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1384)
  */
 function puiw_puiw_setting_section_default($arg1, $arg2) {
     // Modify the output for puiw setting section default.
@@ -2349,6 +3283,12 @@ add_filter('puiw_setting_section_default', 'puiw_puiw_setting_section_default', 
 ```php
 /**
  * Filter related to woocommerce get settings {$this->id}.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1470)
  */
 function puiw_woocommerce_get_settings_{$this->id}($arg1, $arg2) {
     // Modify the output for woocommerce get settings {$this->id}.
@@ -2362,6 +3302,12 @@ add_filter('woocommerce_get_settings_{$this->id}', 'puiw_woocommerce_get_setting
 ```php
 /**
  * Filter related to puiw debug list items.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1610)
  */
 function puiw_puiw_debug_list_items($arg1, $arg2) {
     // Modify the output for puiw debug list items.
@@ -2375,6 +3321,12 @@ add_filter('puiw_debug_list_items', 'puiw_puiw_debug_list_items', 10, 2);
 ```php
 /**
  * Filter related to puiw section debug html.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1637)
  */
 function puiw_puiw_section_debug_html($arg1, $arg2) {
     // Modify the output for puiw section debug html.
@@ -2388,6 +3340,12 @@ add_filter('puiw_section_debug_html', 'puiw_puiw_section_debug_html', 10, 2);
 ```php
 /**
  * Filter related to puiw section color html.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1673)
  */
 function puiw_puiw_section_color_html($arg1, $arg2) {
     // Modify the output for puiw section color html.
@@ -2401,6 +3359,12 @@ add_filter('puiw_section_color_html', 'puiw_puiw_section_color_html', 10, 2);
 ```php
 /**
  * Filter related to puiw section migrate backup html.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-setting.php#L1698)
  */
 function puiw_puiw_section_migrate_backup_html($arg1, $arg2) {
     // Modify the output for puiw section migrate backup html.
@@ -2417,6 +3381,12 @@ add_filter('puiw_section_migrate_backup_html', 'puiw_puiw_section_migrate_backup
 ```php
 /**
  * Filter related to pepro one page purchase categories args.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L2225)
  */
 function puiw_pepro_one_page_purchase_categories_args($arg1, $arg2) {
     // Modify the output for pepro one page purchase categories args.
@@ -2430,6 +3400,12 @@ add_filter('pepro_one_page_purchase_categories_args', 'puiw_pepro_one_page_purch
 ```php
 /**
  * Filter related to pepro one page purchase prodcuts args.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L2232)
  */
 function puiw_pepro_one_page_purchase_prodcuts_args($arg1, $arg2) {
     // Modify the output for pepro one page purchase prodcuts args.
@@ -2443,6 +3419,12 @@ add_filter('pepro_one_page_purchase_prodcuts_args', 'puiw_pepro_one_page_purchas
 ```php
 /**
  * Filter related to pepro one page purchase prodcuts date format.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L2244)
  */
 function puiw_pepro_one_page_purchase_prodcuts_date_format($arg1, $arg2) {
     // Modify the output for pepro one page purchase prodcuts date format.
@@ -2456,6 +3438,12 @@ add_filter('pepro_one_page_purchase_prodcuts_date_format', 'puiw_pepro_one_page_
 ```php
 /**
  * Filter related to puiw get product weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L25)
  */
 function puiw_puiw_get_product_weight($arg1, $arg2) {
     // Modify the output for puiw get product weight.
@@ -2469,6 +3457,12 @@ add_filter('puiw_get_product_weight', 'puiw_puiw_get_product_weight', 10, 2);
 ```php
 /**
  * Filter related to puiw get product dimension.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L54)
  */
 function puiw_puiw_get_product_dimension($arg1, $arg2) {
     // Modify the output for puiw get product dimension.
@@ -2482,6 +3476,12 @@ add_filter('puiw_get_product_dimension', 'puiw_puiw_get_product_dimension', 10, 
 ```php
 /**
  * Filter related to puiw get show product sku inventory.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1297)
  */
 function puiw_puiw_get_show_product_sku_inventory($arg1, $arg2) {
     // Modify the output for puiw get show product sku inventory.
@@ -2495,6 +3495,12 @@ add_filter('puiw_get_show_product_sku_inventory', 'puiw_puiw_get_show_product_sk
 ```php
 /**
  * Filter related to puiw get show product sku2 inventory.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1313)
  */
 function puiw_puiw_get_show_product_sku2_inventory($arg1, $arg2) {
     // Modify the output for puiw get show product sku2 inventory.
@@ -2508,6 +3514,12 @@ add_filter('puiw_get_show_product_sku2_inventory', 'puiw_puiw_get_show_product_s
 ```php
 /**
  * Filter related to puiw get show product weight in inventory.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1330)
  */
 function puiw_puiw_get_show_product_weight_in_inventory($arg1, $arg2) {
     // Modify the output for puiw get show product weight in inventory.
@@ -2521,6 +3533,12 @@ add_filter('puiw_get_show_product_weight_in_inventory', 'puiw_puiw_get_show_prod
 ```php
 /**
  * Filter related to puiw get show product total weight in inventory.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1346)
  */
 function puiw_puiw_get_show_product_total_weight_in_inventory($arg1, $arg2) {
     // Modify the output for puiw get show product total weight in inventory.
@@ -2534,6 +3552,12 @@ add_filter('puiw_get_show_product_total_weight_in_inventory', 'puiw_puiw_get_sho
 ```php
 /**
  * Filter related to puiw get show product dimensions in inventory.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1362)
  */
 function puiw_puiw_get_show_product_dimensions_in_inventory($arg1, $arg2) {
     // Modify the output for puiw get show product dimensions in inventory.
@@ -2547,6 +3571,12 @@ add_filter('puiw_get_show_product_dimensions_in_inventory', 'puiw_puiw_get_show_
 ```php
 /**
  * Filter related to puiw get show product tax.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1394)
  */
 function puiw_puiw_get_show_product_tax($arg1, $arg2) {
     // Modify the output for puiw get show product tax.
@@ -2560,6 +3590,12 @@ add_filter('puiw_get_show_product_tax', 'puiw_puiw_get_show_product_tax', 10, 2)
 ```php
 /**
  * Filter related to puiw get show product quantity in inventory.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1410)
  */
 function puiw_puiw_get_show_product_quantity_in_inventory($arg1, $arg2) {
     // Modify the output for puiw get show product quantity in inventory.
@@ -2573,6 +3609,12 @@ add_filter('puiw_get_show_product_quantity_in_inventory', 'puiw_puiw_get_show_pr
 ```php
 /**
  * Filter related to puiw get show product note in inventory.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1426)
  */
 function puiw_puiw_get_show_product_note_in_inventory($arg1, $arg2) {
     // Modify the output for puiw get show product note in inventory.
@@ -2586,6 +3628,12 @@ add_filter('puiw_get_show_product_note_in_inventory', 'puiw_puiw_get_show_produc
 ```php
 /**
  * Filter related to puiw get show product image inventory.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1442)
  */
 function puiw_puiw_get_show_product_image_inventory($arg1, $arg2) {
     // Modify the output for puiw get show product image inventory.
@@ -2599,6 +3647,12 @@ add_filter('puiw_get_show_product_image_inventory', 'puiw_puiw_get_show_product_
 ```php
 /**
  * Filter related to puiw get show purchase complete date.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1666)
  */
 function puiw_puiw_get_show_purchase_complete_date($arg1, $arg2) {
     // Modify the output for puiw get show purchase complete date.
@@ -2612,6 +3666,12 @@ add_filter('puiw_get_show_purchase_complete_date', 'puiw_puiw_get_show_purchase_
 ```php
 /**
  * Filter related to puiw get show product image.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1698)
  */
 function puiw_puiw_get_show_product_image($arg1, $arg2) {
     // Modify the output for puiw get show product image.
@@ -2625,6 +3685,12 @@ add_filter('puiw_get_show_product_image', 'puiw_puiw_get_show_product_image', 10
 ```php
 /**
  * Filter related to puiw get show product purchase note.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1714)
  */
 function puiw_puiw_get_show_product_purchase_note($arg1, $arg2) {
     // Modify the output for puiw get show product purchase note.
@@ -2638,6 +3704,12 @@ add_filter('puiw_get_show_product_purchase_note', 'puiw_puiw_get_show_product_pu
 ```php
 /**
  * Filter related to puiw get show product weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1971)
  */
 function puiw_puiw_get_show_product_weight($arg1, $arg2) {
     // Modify the output for puiw get show product weight.
@@ -2651,6 +3723,12 @@ add_filter('puiw_get_show_product_weight', 'puiw_puiw_get_show_product_weight', 
 ```php
 /**
  * Filter related to puiw get show product dimensions.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1987)
  */
 function puiw_puiw_get_show_product_dimensions($arg1, $arg2) {
     // Modify the output for puiw get show product dimensions.
@@ -2664,6 +3742,12 @@ add_filter('puiw_get_show_product_dimensions', 'puiw_puiw_get_show_product_dimen
 ```php
 /**
  * Filter related to puiw get show product sku.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L2003)
  */
 function puiw_puiw_get_show_product_sku($arg1, $arg2) {
     // Modify the output for puiw get show product sku.
@@ -2677,6 +3761,12 @@ add_filter('puiw_get_show_product_sku', 'puiw_puiw_get_show_product_sku', 10, 2)
 ```php
 /**
  * Filter related to puiw get show product sku2.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L2019)
  */
 function puiw_puiw_get_show_product_sku2($arg1, $arg2) {
     // Modify the output for puiw get show product sku2.
@@ -2690,6 +3780,12 @@ add_filter('puiw_get_show_product_sku2', 'puiw_puiw_get_show_product_sku2', 10, 
 ```php
 /**
  * Filter related to puiw get woosb show bundled products.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L2067)
  */
 function puiw_puiw_get_woosb_show_bundled_products($arg1, $arg2) {
     // Modify the output for puiw get woosb show bundled products.
@@ -2706,6 +3802,12 @@ add_filter('puiw_get_woosb_show_bundled_products', 'puiw_puiw_get_woosb_show_bun
 ```php
 /**
  * Filter related to puiw email invoice customer subject.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L333)
  */
 function puiw_puiw_email_invoice_customer_subject($arg1, $arg2) {
     // Modify the output for puiw email invoice customer subject.
@@ -2719,6 +3821,12 @@ add_filter('puiw_email_invoice_customer_subject', 'puiw_puiw_email_invoice_custo
 ```php
 /**
  * Filter related to pepro ultimate invoice orders action.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L1456)
  */
 function puiw_pepro_ultimate_invoice_orders_action($arg1, $arg2) {
     // Modify the output for pepro ultimate invoice orders action.
@@ -2732,6 +3840,12 @@ add_filter('pepro_ultimate_invoice_orders_action', 'puiw_pepro_ultimate_invoice_
 ```php
 /**
  * Filter related to pepro ultimate invoice default options.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L1714)
  */
 function puiw_pepro_ultimate_invoice_default_options($arg1, $arg2) {
     // Modify the output for pepro ultimate invoice default options.
@@ -2745,6 +3859,12 @@ add_filter('pepro_ultimate_invoice_default_options', 'puiw_pepro_ultimate_invoic
 ```php
 /**
  * Filter related to pepro ultimate invoice orders column data.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-column.php#L144)
  */
 function puiw_pepro_ultimate_invoice_orders_column_data($arg1, $arg2) {
     // Modify the output for pepro ultimate invoice orders column data.
@@ -2758,6 +3878,12 @@ add_filter('pepro_ultimate_invoice_orders_column_data', 'puiw_pepro_ultimate_inv
 ```php
 /**
  * Filter related to puiw get invoice title.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L150)
  */
 function puiw_puiw_get_invoice_title($arg1, $arg2) {
     // Modify the output for puiw get invoice title.
@@ -2771,6 +3897,12 @@ add_filter('puiw_get_invoice_title', 'puiw_puiw_get_invoice_title', 10, 2);
 ```php
 /**
  * Filter related to puiw get send invoices via email.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L459)
  */
 function puiw_puiw_get_send_invoices_via_email($arg1, $arg2) {
     // Modify the output for puiw get send invoices via email.
@@ -2784,6 +3916,12 @@ add_filter('puiw_get_send_invoices_via_email', 'puiw_puiw_get_send_invoices_via_
 ```php
 /**
  * Filter related to puiw get send invoices via email opt.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L475)
  */
 function puiw_puiw_get_send_invoices_via_email_opt($arg1, $arg2) {
     // Modify the output for puiw get send invoices via email opt.
@@ -2797,6 +3935,12 @@ add_filter('puiw_get_send_invoices_via_email_opt', 'puiw_puiw_get_send_invoices_
 ```php
 /**
  * Filter related to puiw get send invoices via email admin.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L491)
  */
 function puiw_puiw_get_send_invoices_via_email_admin($arg1, $arg2) {
     // Modify the output for puiw get send invoices via email admin.
@@ -2810,6 +3954,12 @@ add_filter('puiw_get_send_invoices_via_email_admin', 'puiw_puiw_get_send_invoice
 ```php
 /**
  * Filter related to puiw get send invoices via email opt admin.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L507)
  */
 function puiw_puiw_get_send_invoices_via_email_opt_admin($arg1, $arg2) {
     // Modify the output for puiw get send invoices via email opt admin.
@@ -2823,6 +3973,12 @@ add_filter('puiw_get_send_invoices_via_email_opt_admin', 'puiw_puiw_get_send_inv
 ```php
 /**
  * Filter related to puiw get send invoices via email shpmngrs.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L523)
  */
 function puiw_puiw_get_send_invoices_via_email_shpmngrs($arg1, $arg2) {
     // Modify the output for puiw get send invoices via email shpmngrs.
@@ -2836,6 +3992,12 @@ add_filter('puiw_get_send_invoices_via_email_shpmngrs', 'puiw_puiw_get_send_invo
 ```php
 /**
  * Filter related to puiw get allow users use invoices.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L539)
  */
 function puiw_puiw_get_allow_users_use_invoices($arg1, $arg2) {
     // Modify the output for puiw get allow users use invoices.
@@ -2849,6 +4011,12 @@ add_filter('puiw_get_allow_users_use_invoices', 'puiw_puiw_get_allow_users_use_i
 ```php
 /**
  * Filter related to puiw get allow users have invoices.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L555)
  */
 function puiw_puiw_get_allow_users_have_invoices($arg1, $arg2) {
     // Modify the output for puiw get allow users have invoices.
@@ -2862,6 +4030,12 @@ add_filter('puiw_get_allow_users_have_invoices', 'puiw_puiw_get_allow_users_have
 ```php
 /**
  * Filter related to puiw get allow guest users view invoices.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L571)
  */
 function puiw_puiw_get_allow_guest_users_view_invoices($arg1, $arg2) {
     // Modify the output for puiw get allow guest users view invoices.
@@ -2875,6 +4049,12 @@ add_filter('puiw_get_allow_guest_users_view_invoices', 'puiw_puiw_get_allow_gues
 ```php
 /**
  * Filter related to puiw get allow users use invoices criteria.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L587)
  */
 function puiw_puiw_get_allow_users_use_invoices_criteria($arg1, $arg2) {
     // Modify the output for puiw get allow users use invoices criteria.
@@ -2888,6 +4068,12 @@ add_filter('puiw_get_allow_users_use_invoices_criteria', 'puiw_puiw_get_allow_us
 ```php
 /**
  * Filter related to puiw get show invoices id barcode.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L603)
  */
 function puiw_puiw_get_show_invoices_id_barcode($arg1, $arg2) {
     // Modify the output for puiw get show invoices id barcode.
@@ -2901,6 +4087,12 @@ add_filter('puiw_get_show_invoices_id_barcode', 'puiw_puiw_get_show_invoices_id_
 ```php
 /**
  * Filter related to puiw get allow preorder invoice.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L763)
  */
 function puiw_puiw_get_allow_preorder_invoice($arg1, $arg2) {
     // Modify the output for puiw get allow preorder invoice.
@@ -2914,6 +4106,12 @@ add_filter('puiw_get_allow_preorder_invoice', 'puiw_puiw_get_allow_preorder_invo
 ```php
 /**
  * Filter related to puiw get attach pdf invoices to mail.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L875)
  */
 function puiw_puiw_get_attach_pdf_invoices_to_mail($arg1, $arg2) {
     // Modify the output for puiw get attach pdf invoices to mail.
@@ -2927,6 +4125,12 @@ add_filter('puiw_get_attach_pdf_invoices_to_mail', 'puiw_puiw_get_attach_pdf_inv
 ```php
 /**
  * Filter related to puiw get preinvoice template.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1041)
  */
 function puiw_puiw_get_preinvoice_template($arg1, $arg2) {
     // Modify the output for puiw get preinvoice template.
@@ -2940,6 +4144,12 @@ add_filter('puiw_get_preinvoice_template', 'puiw_puiw_get_preinvoice_template', 
 ```php
 /**
  * Filter related to puiw get preinvoice theme color.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1057)
  */
 function puiw_puiw_get_preinvoice_theme_color($arg1, $arg2) {
     // Modify the output for puiw get preinvoice theme color.
@@ -2953,6 +4163,12 @@ add_filter('puiw_get_preinvoice_theme_color', 'puiw_puiw_get_preinvoice_theme_co
 ```php
 /**
  * Filter related to puiw get preinvoice theme color2.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1073)
  */
 function puiw_puiw_get_preinvoice_theme_color2($arg1, $arg2) {
     // Modify the output for puiw get preinvoice theme color2.
@@ -2966,6 +4182,12 @@ add_filter('puiw_get_preinvoice_theme_color2', 'puiw_puiw_get_preinvoice_theme_c
 ```php
 /**
  * Filter related to puiw get preinvoice theme color3.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1089)
  */
 function puiw_puiw_get_preinvoice_theme_color3($arg1, $arg2) {
     // Modify the output for puiw get preinvoice theme color3.
@@ -2979,6 +4201,12 @@ add_filter('puiw_get_preinvoice_theme_color3', 'puiw_puiw_get_preinvoice_theme_c
 ```php
 /**
  * Filter related to puiw get invoice prefix.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1121)
  */
 function puiw_puiw_get_invoice_prefix($arg1, $arg2) {
     // Modify the output for puiw get invoice prefix.
@@ -2992,6 +4220,12 @@ add_filter('puiw_get_invoice_prefix', 'puiw_puiw_get_invoice_prefix', 10, 2);
 ```php
 /**
  * Filter related to puiw get invoice suffix.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1153)
  */
 function puiw_puiw_get_invoice_suffix($arg1, $arg2) {
     // Modify the output for puiw get invoice suffix.
@@ -3005,6 +4239,12 @@ add_filter('puiw_get_invoice_suffix', 'puiw_puiw_get_invoice_suffix', 10, 2);
 ```php
 /**
  * Filter related to puiw get invoice start.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1169)
  */
 function puiw_puiw_get_invoice_start($arg1, $arg2) {
     // Modify the output for puiw get invoice start.
@@ -3018,6 +4258,12 @@ add_filter('puiw_get_invoice_start', 'puiw_puiw_get_invoice_start', 10, 2);
 ```php
 /**
  * Filter related to puiw get invoices footer.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1265)
  */
 function puiw_puiw_get_invoices_footer($arg1, $arg2) {
     // Modify the output for puiw get invoices footer.
@@ -3031,6 +4277,12 @@ add_filter('puiw_get_invoices_footer', 'puiw_puiw_get_invoices_footer', 10, 2);
 ```php
 /**
  * Filter related to puiw printinvoice getinvoice id.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L204)
  */
 function puiw_puiw_printinvoice_getinvoice_id($arg1, $arg2) {
     // Modify the output for puiw printinvoice getinvoice id.
@@ -3044,6 +4296,12 @@ add_filter('puiw_printinvoice_getinvoice_id', 'puiw_puiw_printinvoice_getinvoice
 ```php
 /**
  * Filter related to puiw printinvoice getinvoice id en.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L205)
  */
 function puiw_puiw_printinvoice_getinvoice_id_en($arg1, $arg2) {
     // Modify the output for puiw printinvoice getinvoice id en.
@@ -3057,6 +4315,12 @@ add_filter('puiw_printinvoice_getinvoice_id_en', 'puiw_puiw_printinvoice_getinvo
 ```php
 /**
  * Filter related to puiw printinvoice getinvoice id raw.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L206)
  */
 function puiw_puiw_printinvoice_getinvoice_id_raw($arg1, $arg2) {
     // Modify the output for puiw printinvoice getinvoice id raw.
@@ -3070,6 +4334,12 @@ add_filter('puiw_printinvoice_getinvoice_id_raw', 'puiw_puiw_printinvoice_getinv
 ```php
 /**
  * Filter related to puiw printinvoice getinvoice title.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L207)
  */
 function puiw_puiw_printinvoice_getinvoice_title($arg1, $arg2) {
     // Modify the output for puiw printinvoice getinvoice title.
@@ -3083,6 +4353,12 @@ add_filter('puiw_printinvoice_getinvoice_title', 'puiw_puiw_printinvoice_getinvo
 ```php
 /**
  * Filter related to puiw printinvoice getinvoice payment method.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L208)
  */
 function puiw_puiw_printinvoice_getinvoice_payment_method($arg1, $arg2) {
     // Modify the output for puiw printinvoice getinvoice payment method.
@@ -3096,6 +4372,12 @@ add_filter('puiw_printinvoice_getinvoice_payment_method', 'puiw_puiw_printinvoic
 ```php
 /**
  * Filter related to puiw printinvoice getinvoice shipping method.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L223)
  */
 function puiw_puiw_printinvoice_getinvoice_shipping_method($arg1, $arg2) {
     // Modify the output for puiw printinvoice getinvoice shipping method.
@@ -3109,6 +4391,12 @@ add_filter('puiw_printinvoice_getinvoice_shipping_method', 'puiw_puiw_printinvoi
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer email.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L210)
  */
 function puiw_puiw_printinvoice_getcustomer_email($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer email.
@@ -3122,6 +4410,12 @@ add_filter('puiw_printinvoice_getcustomer_email', 'puiw_puiw_printinvoice_getcus
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer phone.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L211)
  */
 function puiw_puiw_printinvoice_getcustomer_phone($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer phone.
@@ -3135,6 +4429,12 @@ add_filter('puiw_printinvoice_getcustomer_phone', 'puiw_puiw_printinvoice_getcus
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer firstname.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L212)
  */
 function puiw_puiw_printinvoice_getcustomer_firstname($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer firstname.
@@ -3148,6 +4448,12 @@ add_filter('puiw_printinvoice_getcustomer_firstname', 'puiw_puiw_printinvoice_ge
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer lastname.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L213)
  */
 function puiw_puiw_printinvoice_getcustomer_lastname($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer lastname.
@@ -3161,6 +4467,12 @@ add_filter('puiw_printinvoice_getcustomer_lastname', 'puiw_puiw_printinvoice_get
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer fullname.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L214)
  */
 function puiw_puiw_printinvoice_getcustomer_fullname($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer fullname.
@@ -3174,6 +4486,12 @@ add_filter('puiw_printinvoice_getcustomer_fullname', 'puiw_puiw_printinvoice_get
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer company.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L215)
  */
 function puiw_puiw_printinvoice_getcustomer_company($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer company.
@@ -3187,6 +4505,12 @@ add_filter('puiw_printinvoice_getcustomer_company', 'puiw_puiw_printinvoice_getc
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer country.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L216)
  */
 function puiw_puiw_printinvoice_getcustomer_country($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer country.
@@ -3200,6 +4524,12 @@ add_filter('puiw_printinvoice_getcustomer_country', 'puiw_puiw_printinvoice_getc
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer state.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L217)
  */
 function puiw_puiw_printinvoice_getcustomer_state($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer state.
@@ -3213,6 +4543,12 @@ add_filter('puiw_printinvoice_getcustomer_state', 'puiw_puiw_printinvoice_getcus
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer city.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L218)
  */
 function puiw_puiw_printinvoice_getcustomer_city($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer city.
@@ -3226,6 +4562,12 @@ add_filter('puiw_printinvoice_getcustomer_city', 'puiw_puiw_printinvoice_getcust
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer address 1.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L219)
  */
 function puiw_puiw_printinvoice_getcustomer_address_1($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer address 1.
@@ -3239,6 +4581,12 @@ add_filter('puiw_printinvoice_getcustomer_address_1', 'puiw_puiw_printinvoice_ge
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer address 2.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L220)
  */
 function puiw_puiw_printinvoice_getcustomer_address_2($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer address 2.
@@ -3252,6 +4600,12 @@ add_filter('puiw_printinvoice_getcustomer_address_2', 'puiw_puiw_printinvoice_ge
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer postcode.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L221)
  */
 function puiw_puiw_printinvoice_getcustomer_postcode($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer postcode.
@@ -3265,6 +4619,12 @@ add_filter('puiw_printinvoice_getcustomer_postcode', 'puiw_puiw_printinvoice_get
 ```php
 /**
  * Filter related to puiw printinvoice getinvoicecustomer signature.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L222)
  */
 function puiw_puiw_printinvoice_getinvoicecustomer_signature($arg1, $arg2) {
     // Modify the output for puiw printinvoice getinvoicecustomer signature.
@@ -3278,6 +4638,12 @@ add_filter('puiw_printinvoice_getinvoicecustomer_signature', 'puiw_puiw_printinv
 ```php
 /**
  * Filter related to puiw printinvoice getinvoice shipping method.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L223)
  */
 function puiw_puiw_printinvoice_getinvoice_shipping_method($arg1, $arg2) {
     // Modify the output for puiw printinvoice getinvoice shipping method.
@@ -3291,6 +4657,12 @@ add_filter('puiw_printinvoice_getinvoice_shipping_method', 'puiw_puiw_printinvoi
 ```php
 /**
  * Filter related to puiw printinvoice getcustomer uin.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L224)
  */
 function puiw_puiw_printinvoice_getcustomer_uin($arg1, $arg2) {
     // Modify the output for puiw printinvoice getcustomer uin.
@@ -3304,6 +4676,12 @@ add_filter('puiw_printinvoice_getcustomer_uin', 'puiw_puiw_printinvoice_getcusto
 ```php
 /**
  * Filter related to puiw printinvoice getinvoice qrdata.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L225)
  */
 function puiw_puiw_printinvoice_getinvoice_qrdata($arg1, $arg2) {
     // Modify the output for puiw printinvoice getinvoice qrdata.
@@ -3317,6 +4695,12 @@ add_filter('puiw_printinvoice_getinvoice_qrdata', 'puiw_puiw_printinvoice_getinv
 ```php
 /**
  * Filter related to puiw printinvoice address template.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L232)
  */
 function puiw_puiw_printinvoice_address_template($arg1, $arg2) {
     // Modify the output for puiw printinvoice address template.
@@ -3330,6 +4714,12 @@ add_filter('puiw_printinvoice_address_template', 'puiw_puiw_printinvoice_address
 ```php
 /**
  * Filter related to puiw printinvoice address template replace.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L248)
  */
 function puiw_puiw_printinvoice_address_template_replace($arg1, $arg2) {
     // Modify the output for puiw printinvoice address template replace.
@@ -3343,6 +4733,12 @@ add_filter('puiw_printinvoice_address_template_replace', 'puiw_puiw_printinvoice
 ```php
 /**
  * Filter related to puiw printinvoice preserve english numbers.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L298)
  */
 function puiw_puiw_printinvoice_preserve_english_numbers($arg1, $arg2) {
     // Modify the output for puiw printinvoice preserve english numbers.
@@ -3356,6 +4752,12 @@ add_filter('puiw_printinvoice_preserve_english_numbers', 'puiw_puiw_printinvoice
 ```php
 /**
  * Filter related to puiw printinvoice preserve html tags.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L353)
  */
 function puiw_puiw_printinvoice_preserve_html_tags($arg1, $arg2) {
     // Modify the output for puiw printinvoice preserve html tags.
@@ -3369,6 +4771,12 @@ add_filter('puiw_printinvoice_preserve_html_tags', 'puiw_puiw_printinvoice_prese
 ```php
 /**
  * Filter related to puiw printinvoice check user has access.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L376)
  */
 function puiw_puiw_printinvoice_check_user_has_access($arg1, $arg2) {
     // Modify the output for puiw printinvoice check user has access.
@@ -3382,6 +4790,12 @@ add_filter('puiw_printinvoice_check_user_has_access', 'puiw_puiw_printinvoice_ch
 ```php
 /**
  * Filter related to puiw printinvoice create html options.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1670)
  */
 function puiw_puiw_printinvoice_create_html_options($arg1, $arg2) {
     // Modify the output for puiw printinvoice create html options.
@@ -3395,6 +4809,12 @@ add_filter('puiw_printinvoice_create_html_options', 'puiw_puiw_printinvoice_crea
 ```php
 /**
  * Filter related to puiw printinvoice order note customer.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L478)
  */
 function puiw_puiw_printinvoice_order_note_customer($arg1, $arg2) {
     // Modify the output for puiw printinvoice order note customer.
@@ -3408,6 +4828,12 @@ add_filter('puiw_printinvoice_order_note_customer', 'puiw_puiw_printinvoice_orde
 ```php
 /**
  * Filter related to puiw printinvoice order note shopmngr.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L479)
  */
 function puiw_puiw_printinvoice_order_note_shopmngr($arg1, $arg2) {
     // Modify the output for puiw printinvoice order note shopmngr.
@@ -3421,6 +4847,12 @@ add_filter('puiw_printinvoice_order_note_shopmngr', 'puiw_puiw_printinvoice_orde
 ```php
 /**
  * Filter related to puiw printinvoice HTML body.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L598)
  */
 function puiw_puiw_printinvoice_HTML_body($arg1, $arg2) {
     // Modify the output for puiw printinvoice HTML body.
@@ -3434,6 +4866,12 @@ add_filter('puiw_printinvoice_HTML_body', 'puiw_puiw_printinvoice_HTML_body', 10
 ```php
 /**
  * Filter related to puiw printinvoice HTML extrahead.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L599)
  */
 function puiw_puiw_printinvoice_HTML_extrahead($arg1, $arg2) {
     // Modify the output for puiw printinvoice HTML extrahead.
@@ -3447,6 +4885,12 @@ add_filter('puiw_printinvoice_HTML_extrahead', 'puiw_puiw_printinvoice_HTML_extr
 ```php
 /**
  * Filter related to puiw printinvoice HTML title.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L600)
  */
 function puiw_puiw_printinvoice_HTML_title($arg1, $arg2) {
     // Modify the output for puiw printinvoice HTML title.
@@ -3460,6 +4904,12 @@ add_filter('puiw_printinvoice_HTML_title', 'puiw_puiw_printinvoice_HTML_title', 
 ```php
 /**
  * Filter related to puiw printinvoice HTML style.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L601)
  */
 function puiw_puiw_printinvoice_HTML_style($arg1, $arg2) {
     // Modify the output for puiw printinvoice HTML style.
@@ -3473,6 +4923,12 @@ add_filter('puiw_printinvoice_HTML_style', 'puiw_puiw_printinvoice_HTML_style', 
 ```php
 /**
  * Filter related to puiw invoice item get name.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1490)
  */
 function puiw_puiw_invoice_item_get_name($arg1, $arg2) {
     // Modify the output for puiw invoice item get name.
@@ -3486,6 +4942,12 @@ add_filter('puiw_invoice_item_get_name', 'puiw_puiw_invoice_item_get_name', 10, 
 ```php
 /**
  * Filter related to puiw invoice item extra classes.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1491)
  */
 function puiw_puiw_invoice_item_extra_classes($arg1, $arg2) {
     // Modify the output for puiw invoice item extra classes.
@@ -3499,6 +4961,12 @@ add_filter('puiw_invoice_item_extra_classes', 'puiw_puiw_invoice_item_extra_clas
 ```php
 /**
  * Filter related to puiw invoice item get quantity.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1492)
  */
 function puiw_puiw_invoice_item_get_quantity($arg1, $arg2) {
     // Modify the output for puiw invoice item get quantity.
@@ -3512,6 +4980,12 @@ add_filter('puiw_invoice_item_get_quantity', 'puiw_puiw_invoice_item_get_quantit
 ```php
 /**
  * Filter related to puiw invoice item get subtotal.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1493)
  */
 function puiw_puiw_invoice_item_get_subtotal($arg1, $arg2) {
     // Modify the output for puiw invoice item get subtotal.
@@ -3525,6 +4999,12 @@ add_filter('puiw_invoice_item_get_subtotal', 'puiw_puiw_invoice_item_get_subtota
 ```php
 /**
  * Filter related to puiw invoice item get subtotal tax.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1495)
  */
 function puiw_puiw_invoice_item_get_subtotal_tax($arg1, $arg2) {
     // Modify the output for puiw invoice item get subtotal tax.
@@ -3538,6 +5018,12 @@ add_filter('puiw_invoice_item_get_subtotal_tax', 'puiw_puiw_invoice_item_get_sub
 ```php
 /**
  * Filter related to puiw invoice item get total.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1494)
  */
 function puiw_puiw_invoice_item_get_total($arg1, $arg2) {
     // Modify the output for puiw invoice item get total.
@@ -3551,6 +5037,12 @@ add_filter('puiw_invoice_item_get_total', 'puiw_puiw_invoice_item_get_total', 10
 ```php
 /**
  * Filter related to puiw invoice item get total tax.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L628)
  */
 function puiw_puiw_invoice_item_get_total_tax($arg1, $arg2) {
     // Modify the output for puiw invoice item get total tax.
@@ -3564,6 +5056,12 @@ add_filter('puiw_invoice_item_get_total_tax', 'puiw_puiw_invoice_item_get_total_
 ```php
 /**
  * Filter related to puiw invoice item get total tax inc.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L629)
  */
 function puiw_puiw_invoice_item_get_total_tax_inc($arg1, $arg2) {
     // Modify the output for puiw invoice item get total tax inc.
@@ -3577,6 +5075,12 @@ add_filter('puiw_invoice_item_get_total_tax_inc', 'puiw_puiw_invoice_item_get_to
 ```php
 /**
  * Filter related to puiw invoice item get tax class.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1496)
  */
 function puiw_puiw_invoice_item_get_tax_class($arg1, $arg2) {
     // Modify the output for puiw invoice item get tax class.
@@ -3590,6 +5094,12 @@ add_filter('puiw_invoice_item_get_tax_class', 'puiw_puiw_invoice_item_get_tax_cl
 ```php
 /**
  * Filter related to puiw invoice item get tax status.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1497)
  */
 function puiw_puiw_invoice_item_get_tax_status($arg1, $arg2) {
     // Modify the output for puiw invoice item get tax status.
@@ -3603,6 +5113,12 @@ add_filter('puiw_invoice_item_get_tax_status', 'puiw_puiw_invoice_item_get_tax_s
 ```php
 /**
  * Filter related to puiw invoice item get meta data.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1498)
  */
 function puiw_puiw_invoice_item_get_meta_data($arg1, $arg2) {
     // Modify the output for puiw invoice item get meta data.
@@ -3616,6 +5132,12 @@ add_filter('puiw_invoice_item_get_meta_data', 'puiw_puiw_invoice_item_get_meta_d
 ```php
 /**
  * Filter related to puiw invoice item get purchase note.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1499)
  */
 function puiw_puiw_invoice_item_get_purchase_note($arg1, $arg2) {
     // Modify the output for puiw invoice item get purchase note.
@@ -3629,6 +5151,12 @@ add_filter('puiw_invoice_item_get_purchase_note', 'puiw_puiw_invoice_item_get_pu
 ```php
 /**
  * Filter related to puiw invoice item get product weight raw.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1501)
  */
 function puiw_puiw_invoice_item_get_product_weight_raw($arg1, $arg2) {
     // Modify the output for puiw invoice item get product weight raw.
@@ -3642,6 +5170,12 @@ add_filter('puiw_invoice_item_get_product_weight_raw', 'puiw_puiw_invoice_item_g
 ```php
 /**
  * Filter related to puiw invoice item get product weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1502)
  */
 function puiw_puiw_invoice_item_get_product_weight($arg1, $arg2) {
     // Modify the output for puiw invoice item get product weight.
@@ -3655,6 +5189,12 @@ add_filter('puiw_invoice_item_get_product_weight', 'puiw_puiw_invoice_item_get_p
 ```php
 /**
  * Filter related to puiw invoice item get product dimension.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1503)
  */
 function puiw_puiw_invoice_item_get_product_dimension($arg1, $arg2) {
     // Modify the output for puiw invoice item get product dimension.
@@ -3668,6 +5208,12 @@ add_filter('puiw_invoice_item_get_product_dimension', 'puiw_puiw_invoice_item_ge
 ```php
 /**
  * Filter related to puiw printinvoice calculate invoice total weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L646)
  */
 function puiw_puiw_printinvoice_calculate_invoice_total_weight($arg1, $arg2) {
     // Modify the output for puiw printinvoice calculate invoice total weight.
@@ -3681,6 +5227,12 @@ add_filter('puiw_printinvoice_calculate_invoice_total_weight', 'puiw_puiw_printi
 ```php
 /**
  * Filter related to puiw invoice item get product discount.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1506)
  */
 function puiw_puiw_invoice_item_get_product_discount($arg1, $arg2) {
     // Modify the output for puiw invoice item get product discount.
@@ -3694,6 +5246,12 @@ add_filter('puiw_invoice_item_get_product_discount', 'puiw_puiw_invoice_item_get
 ```php
 /**
  * Filter related to puiw printinvoice create html lineitem tax formatted.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L783)
  */
 function puiw_puiw_printinvoice_create_html_lineitem_tax_formatted($arg1, $arg2) {
     // Modify the output for puiw printinvoice create html lineitem tax formatted.
@@ -3707,6 +5265,12 @@ add_filter('puiw_printinvoice_create_html_lineitem_tax_formatted', 'puiw_puiw_pr
 ```php
 /**
  * Filter related to puiw printinvoice create html total weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L811)
  */
 function puiw_puiw_printinvoice_create_html_total_weight($arg1, $arg2) {
     // Modify the output for puiw printinvoice create html total weight.
@@ -3720,6 +5284,12 @@ add_filter('puiw_printinvoice_create_html_total_weight', 'puiw_puiw_printinvoice
 ```php
 /**
  * Filter related to puiw printinvoice create html item row metas.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L831)
  */
 function puiw_puiw_printinvoice_create_html_item_row_metas($arg1, $arg2) {
     // Modify the output for puiw printinvoice create html item row metas.
@@ -3733,6 +5303,12 @@ add_filter('puiw_printinvoice_create_html_item_row_metas', 'puiw_puiw_printinvoi
 ```php
 /**
  * Filter related to puiw printinvoice create html options {$key} value.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1679)
  */
 function puiw_puiw_printinvoice_create_html_options_{$key}_value($arg1, $arg2) {
     // Modify the output for puiw printinvoice create html options {$key} value.
@@ -3746,6 +5322,12 @@ add_filter('puiw_printinvoice_create_html_options_{$key}_value', 'puiw_puiw_prin
 ```php
 /**
  * Filter related to puiw printinvoice return html minfied.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L853)
  */
 function puiw_puiw_printinvoice_return_html_minfied($arg1, $arg2) {
     // Modify the output for puiw printinvoice return html minfied.
@@ -3759,6 +5341,12 @@ add_filter('puiw_printinvoice_return_html_minfied', 'puiw_puiw_printinvoice_retu
 ```php
 /**
  * Filter related to puiw printinvoice return html.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L859)
  */
 function puiw_puiw_printinvoice_return_html($arg1, $arg2) {
     // Modify the output for puiw printinvoice return html.
@@ -3772,6 +5360,12 @@ add_filter('puiw_printinvoice_return_html', 'puiw_puiw_printinvoice_return_html'
 ```php
 /**
  * Filter related to puiw printinvoice pdf footer new.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1040)
  */
 function puiw_puiw_printinvoice_pdf_footer_new($arg1, $arg2) {
     // Modify the output for puiw printinvoice pdf footer new.
@@ -3785,6 +5379,12 @@ add_filter('puiw_printinvoice_pdf_footer_new', 'puiw_puiw_printinvoice_pdf_foote
 ```php
 /**
  * Filter related to puiw invoice item get name.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1490)
  */
 function puiw_puiw_invoice_item_get_name($arg1, $arg2) {
     // Modify the output for puiw invoice item get name.
@@ -3798,6 +5398,12 @@ add_filter('puiw_invoice_item_get_name', 'puiw_puiw_invoice_item_get_name', 10, 
 ```php
 /**
  * Filter related to puiw invoice item extra classes.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1491)
  */
 function puiw_puiw_invoice_item_extra_classes($arg1, $arg2) {
     // Modify the output for puiw invoice item extra classes.
@@ -3811,6 +5417,12 @@ add_filter('puiw_invoice_item_extra_classes', 'puiw_puiw_invoice_item_extra_clas
 ```php
 /**
  * Filter related to puiw invoice item get quantity.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1492)
  */
 function puiw_puiw_invoice_item_get_quantity($arg1, $arg2) {
     // Modify the output for puiw invoice item get quantity.
@@ -3824,6 +5436,12 @@ add_filter('puiw_invoice_item_get_quantity', 'puiw_puiw_invoice_item_get_quantit
 ```php
 /**
  * Filter related to puiw invoice item get subtotal.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1493)
  */
 function puiw_puiw_invoice_item_get_subtotal($arg1, $arg2) {
     // Modify the output for puiw invoice item get subtotal.
@@ -3837,6 +5455,12 @@ add_filter('puiw_invoice_item_get_subtotal', 'puiw_puiw_invoice_item_get_subtota
 ```php
 /**
  * Filter related to puiw invoice item get total.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1494)
  */
 function puiw_puiw_invoice_item_get_total($arg1, $arg2) {
     // Modify the output for puiw invoice item get total.
@@ -3850,6 +5474,12 @@ add_filter('puiw_invoice_item_get_total', 'puiw_puiw_invoice_item_get_total', 10
 ```php
 /**
  * Filter related to puiw invoice item get subtotal tax.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1495)
  */
 function puiw_puiw_invoice_item_get_subtotal_tax($arg1, $arg2) {
     // Modify the output for puiw invoice item get subtotal tax.
@@ -3863,6 +5493,12 @@ add_filter('puiw_invoice_item_get_subtotal_tax', 'puiw_puiw_invoice_item_get_sub
 ```php
 /**
  * Filter related to puiw invoice item get tax class.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1496)
  */
 function puiw_puiw_invoice_item_get_tax_class($arg1, $arg2) {
     // Modify the output for puiw invoice item get tax class.
@@ -3876,6 +5512,12 @@ add_filter('puiw_invoice_item_get_tax_class', 'puiw_puiw_invoice_item_get_tax_cl
 ```php
 /**
  * Filter related to puiw invoice item get tax status.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1497)
  */
 function puiw_puiw_invoice_item_get_tax_status($arg1, $arg2) {
     // Modify the output for puiw invoice item get tax status.
@@ -3889,6 +5531,12 @@ add_filter('puiw_invoice_item_get_tax_status', 'puiw_puiw_invoice_item_get_tax_s
 ```php
 /**
  * Filter related to puiw invoice item get meta data.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1498)
  */
 function puiw_puiw_invoice_item_get_meta_data($arg1, $arg2) {
     // Modify the output for puiw invoice item get meta data.
@@ -3902,6 +5550,12 @@ add_filter('puiw_invoice_item_get_meta_data', 'puiw_puiw_invoice_item_get_meta_d
 ```php
 /**
  * Filter related to puiw invoice item get purchase note.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1499)
  */
 function puiw_puiw_invoice_item_get_purchase_note($arg1, $arg2) {
     // Modify the output for puiw invoice item get purchase note.
@@ -3915,6 +5569,12 @@ add_filter('puiw_invoice_item_get_purchase_note', 'puiw_puiw_invoice_item_get_pu
 ```php
 /**
  * Filter related to puiw invoice item get product weight raw.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1501)
  */
 function puiw_puiw_invoice_item_get_product_weight_raw($arg1, $arg2) {
     // Modify the output for puiw invoice item get product weight raw.
@@ -3928,6 +5588,12 @@ add_filter('puiw_invoice_item_get_product_weight_raw', 'puiw_puiw_invoice_item_g
 ```php
 /**
  * Filter related to puiw invoice item get product weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1502)
  */
 function puiw_puiw_invoice_item_get_product_weight($arg1, $arg2) {
     // Modify the output for puiw invoice item get product weight.
@@ -3941,6 +5607,12 @@ add_filter('puiw_invoice_item_get_product_weight', 'puiw_puiw_invoice_item_get_p
 ```php
 /**
  * Filter related to puiw invoice item get product dimension.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1503)
  */
 function puiw_puiw_invoice_item_get_product_dimension($arg1, $arg2) {
     // Modify the output for puiw invoice item get product dimension.
@@ -3954,6 +5626,12 @@ add_filter('puiw_invoice_item_get_product_dimension', 'puiw_puiw_invoice_item_ge
 ```php
 /**
  * Filter related to puiw invoice item get product discount.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1506)
  */
 function puiw_puiw_invoice_item_get_product_discount($arg1, $arg2) {
     // Modify the output for puiw invoice item get product discount.
@@ -3967,6 +5645,12 @@ add_filter('puiw_invoice_item_get_product_discount', 'puiw_puiw_invoice_item_get
 ```php
 /**
  * Filter related to puiw printslips calculate invoice total weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1339)
  */
 function puiw_puiw_printslips_calculate_invoice_total_weight($arg1, $arg2) {
     // Modify the output for puiw printslips calculate invoice total weight.
@@ -3980,6 +5664,12 @@ add_filter('puiw_printslips_calculate_invoice_total_weight', 'puiw_puiw_printsli
 ```php
 /**
  * Filter related to puiw invoice item get name.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1490)
  */
 function puiw_puiw_invoice_item_get_name($arg1, $arg2) {
     // Modify the output for puiw invoice item get name.
@@ -3993,6 +5683,12 @@ add_filter('puiw_invoice_item_get_name', 'puiw_puiw_invoice_item_get_name', 10, 
 ```php
 /**
  * Filter related to puiw invoice item extra classes.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1491)
  */
 function puiw_puiw_invoice_item_extra_classes($arg1, $arg2) {
     // Modify the output for puiw invoice item extra classes.
@@ -4006,6 +5702,12 @@ add_filter('puiw_invoice_item_extra_classes', 'puiw_puiw_invoice_item_extra_clas
 ```php
 /**
  * Filter related to puiw invoice item get quantity.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1492)
  */
 function puiw_puiw_invoice_item_get_quantity($arg1, $arg2) {
     // Modify the output for puiw invoice item get quantity.
@@ -4019,6 +5721,12 @@ add_filter('puiw_invoice_item_get_quantity', 'puiw_puiw_invoice_item_get_quantit
 ```php
 /**
  * Filter related to puiw invoice item get subtotal.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1493)
  */
 function puiw_puiw_invoice_item_get_subtotal($arg1, $arg2) {
     // Modify the output for puiw invoice item get subtotal.
@@ -4032,6 +5740,12 @@ add_filter('puiw_invoice_item_get_subtotal', 'puiw_puiw_invoice_item_get_subtota
 ```php
 /**
  * Filter related to puiw invoice item get total.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1494)
  */
 function puiw_puiw_invoice_item_get_total($arg1, $arg2) {
     // Modify the output for puiw invoice item get total.
@@ -4045,6 +5759,12 @@ add_filter('puiw_invoice_item_get_total', 'puiw_puiw_invoice_item_get_total', 10
 ```php
 /**
  * Filter related to puiw invoice item get subtotal tax.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1495)
  */
 function puiw_puiw_invoice_item_get_subtotal_tax($arg1, $arg2) {
     // Modify the output for puiw invoice item get subtotal tax.
@@ -4058,6 +5778,12 @@ add_filter('puiw_invoice_item_get_subtotal_tax', 'puiw_puiw_invoice_item_get_sub
 ```php
 /**
  * Filter related to puiw invoice item get tax class.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1496)
  */
 function puiw_puiw_invoice_item_get_tax_class($arg1, $arg2) {
     // Modify the output for puiw invoice item get tax class.
@@ -4071,6 +5797,12 @@ add_filter('puiw_invoice_item_get_tax_class', 'puiw_puiw_invoice_item_get_tax_cl
 ```php
 /**
  * Filter related to puiw invoice item get tax status.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1497)
  */
 function puiw_puiw_invoice_item_get_tax_status($arg1, $arg2) {
     // Modify the output for puiw invoice item get tax status.
@@ -4084,6 +5816,12 @@ add_filter('puiw_invoice_item_get_tax_status', 'puiw_puiw_invoice_item_get_tax_s
 ```php
 /**
  * Filter related to puiw invoice item get meta data.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1498)
  */
 function puiw_puiw_invoice_item_get_meta_data($arg1, $arg2) {
     // Modify the output for puiw invoice item get meta data.
@@ -4097,6 +5835,12 @@ add_filter('puiw_invoice_item_get_meta_data', 'puiw_puiw_invoice_item_get_meta_d
 ```php
 /**
  * Filter related to puiw invoice item get purchase note.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1499)
  */
 function puiw_puiw_invoice_item_get_purchase_note($arg1, $arg2) {
     // Modify the output for puiw invoice item get purchase note.
@@ -4110,6 +5854,12 @@ add_filter('puiw_invoice_item_get_purchase_note', 'puiw_puiw_invoice_item_get_pu
 ```php
 /**
  * Filter related to puiw invoice item get product weight raw.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1501)
  */
 function puiw_puiw_invoice_item_get_product_weight_raw($arg1, $arg2) {
     // Modify the output for puiw invoice item get product weight raw.
@@ -4123,6 +5873,12 @@ add_filter('puiw_invoice_item_get_product_weight_raw', 'puiw_puiw_invoice_item_g
 ```php
 /**
  * Filter related to puiw invoice item get product weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1502)
  */
 function puiw_puiw_invoice_item_get_product_weight($arg1, $arg2) {
     // Modify the output for puiw invoice item get product weight.
@@ -4136,6 +5892,12 @@ add_filter('puiw_invoice_item_get_product_weight', 'puiw_puiw_invoice_item_get_p
 ```php
 /**
  * Filter related to puiw invoice item get product dimension.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1503)
  */
 function puiw_puiw_invoice_item_get_product_dimension($arg1, $arg2) {
     // Modify the output for puiw invoice item get product dimension.
@@ -4149,6 +5911,12 @@ add_filter('puiw_invoice_item_get_product_dimension', 'puiw_puiw_invoice_item_ge
 ```php
 /**
  * Filter related to puiw invoice item get product discount.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1506)
  */
 function puiw_puiw_invoice_item_get_product_discount($arg1, $arg2) {
     // Modify the output for puiw invoice item get product discount.
@@ -4162,6 +5930,12 @@ add_filter('puiw_invoice_item_get_product_discount', 'puiw_puiw_invoice_item_get
 ```php
 /**
  * Filter related to puiw printinventory calculate invoice total weight.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1514)
  */
 function puiw_puiw_printinventory_calculate_invoice_total_weight($arg1, $arg2) {
     // Modify the output for puiw printinventory calculate invoice total weight.
@@ -4175,6 +5949,12 @@ add_filter('puiw_printinventory_calculate_invoice_total_weight', 'puiw_puiw_prin
 ```php
 /**
  * Filter related to puiw printinvoice create html options.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1670)
  */
 function puiw_puiw_printinvoice_create_html_options($arg1, $arg2) {
     // Modify the output for puiw printinvoice create html options.
@@ -4188,6 +5968,12 @@ add_filter('puiw_printinvoice_create_html_options', 'puiw_puiw_printinvoice_crea
 ```php
 /**
  * Filter related to puiw printinvoice create html options {$key} value.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1679)
  */
 function puiw_puiw_printinvoice_create_html_options_{$key}_value($arg1, $arg2) {
     // Modify the output for puiw printinvoice create html options {$key} value.
@@ -4201,6 +5987,12 @@ add_filter('puiw_printinvoice_create_html_options_{$key}_value', 'puiw_puiw_prin
 ```php
 /**
  * Filter related to puiw printinvoice get order final prices.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1871)
  */
 function puiw_puiw_printinvoice_get_order_final_prices($arg1, $arg2) {
     // Modify the output for puiw printinvoice get order final prices.
@@ -4214,6 +6006,12 @@ add_filter('puiw_printinvoice_get_order_final_prices', 'puiw_puiw_printinvoice_g
 ```php
 /**
  * Filter related to puiw printinvoice get order final prices pdf.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1892)
  */
 function puiw_puiw_printinvoice_get_order_final_prices_pdf($arg1, $arg2) {
     // Modify the output for puiw printinvoice get order final prices pdf.
@@ -4230,6 +6028,12 @@ add_filter('puiw_printinvoice_get_order_final_prices_pdf', 'puiw_puiw_printinvoi
 ```php
 /**
  * Filter related to puiw valid order statuses customer auto email.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L284)
  */
 function puiw_puiw_valid_order_statuses_customer_auto_email($arg1, $arg2) {
     // Modify the output for puiw valid order statuses customer auto email.
@@ -4243,6 +6047,12 @@ add_filter('puiw_valid_order_statuses_customer_auto_email', 'puiw_puiw_valid_ord
 ```php
 /**
  * Filter related to puiw valid order statuses shopmngr auto email.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/pepro-ultimate-invoice.php#L296)
  */
 function puiw_puiw_valid_order_statuses_shopmngr_auto_email($arg1, $arg2) {
     // Modify the output for puiw valid order statuses shopmngr auto email.
@@ -4256,6 +6066,12 @@ add_filter('puiw_valid_order_statuses_shopmngr_auto_email', 'puiw_puiw_valid_ord
 ```php
 /**
  * Filter related to puiw generate pdf name orderid format.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1164)
  */
 function puiw_puiw_generate_pdf_name_orderid_format($arg1, $arg2) {
     // Modify the output for puiw generate pdf name orderid format.
@@ -4269,6 +6085,12 @@ add_filter('puiw_generate_pdf_name_orderid_format', 'puiw_puiw_generate_pdf_name
 ```php
 /**
  * Filter related to puiw get allow preorder emptycart.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L795)
  */
 function puiw_puiw_get_allow_preorder_emptycart($arg1, $arg2) {
     // Modify the output for puiw get allow preorder emptycart.
@@ -4282,6 +6104,12 @@ add_filter('puiw_get_allow_preorder_emptycart', 'puiw_puiw_get_allow_preorder_em
 ```php
 /**
  * Filter related to puiw get preorder shopmngr extra note.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L923)
  */
 function puiw_puiw_get_preorder_shopmngr_extra_note($arg1, $arg2) {
     // Modify the output for puiw get preorder shopmngr extra note.
@@ -4295,6 +6123,12 @@ add_filter('puiw_get_preorder_shopmngr_extra_note', 'puiw_puiw_get_preorder_shop
 ```php
 /**
  * Filter related to puiw get preorder customer extra note.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L939)
  */
 function puiw_puiw_get_preorder_customer_extra_note($arg1, $arg2) {
     // Modify the output for puiw get preorder customer extra note.
@@ -4308,6 +6142,12 @@ add_filter('puiw_get_preorder_customer_extra_note', 'puiw_puiw_get_preorder_cust
 ```php
 /**
  * Filter related to puiw get show order note inventory.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1474)
  */
 function puiw_puiw_get_show_order_note_inventory($arg1, $arg2) {
     // Modify the output for puiw get show order note inventory.
@@ -4321,6 +6161,12 @@ add_filter('puiw_get_show_order_note_inventory', 'puiw_puiw_get_show_order_note_
 ```php
 /**
  * Filter related to puiw get show order date.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1538)
  */
 function puiw_puiw_get_show_order_date($arg1, $arg2) {
     // Modify the output for puiw get show order date.
@@ -4334,6 +6180,12 @@ add_filter('puiw_get_show_order_date', 'puiw_puiw_get_show_order_date', 10, 2);
 ```php
 /**
  * Filter related to puiw get show order status.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1650)
  */
 function puiw_puiw_get_show_order_status($arg1, $arg2) {
     // Modify the output for puiw get show order status.
@@ -4347,6 +6199,12 @@ add_filter('puiw_get_show_order_status', 'puiw_puiw_get_show_order_status', 10, 
 ```php
 /**
  * Filter related to puiw get show order items.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1730)
  */
 function puiw_puiw_get_show_order_items($arg1, $arg2) {
     // Modify the output for puiw get show order items.
@@ -4360,6 +6218,12 @@ add_filter('puiw_get_show_order_items', 'puiw_puiw_get_show_order_items', 10, 2)
 ```php
 /**
  * Filter related to puiw get show order total.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1746)
  */
 function puiw_puiw_get_show_order_total($arg1, $arg2) {
     // Modify the output for puiw get show order total.
@@ -4373,6 +6237,12 @@ add_filter('puiw_get_show_order_total', 'puiw_puiw_get_show_order_total', 10, 2)
 ```php
 /**
  * Filter related to puiw get show order note.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1762)
  */
 function puiw_puiw_get_show_order_note($arg1, $arg2) {
     // Modify the output for puiw get show order note.
@@ -4386,6 +6256,12 @@ add_filter('puiw_get_show_order_note', 'puiw_puiw_get_show_order_note', 10, 2);
 ```php
 /**
  * Filter related to puiw get order note.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-template.php#L1795)
  */
 function puiw_puiw_get_order_note($arg1, $arg2) {
     // Modify the output for puiw get order note.
@@ -4399,6 +6275,12 @@ add_filter('puiw_get_order_note', 'puiw_puiw_get_order_note', 10, 2);
 ```php
 /**
  * Filter related to puiw order items.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1479)
  */
 function puiw_puiw_order_items($arg1, $arg2) {
     // Modify the output for puiw order items.
@@ -4412,6 +6294,12 @@ add_filter('puiw_order_items', 'puiw_puiw_order_items', 10, 2);
 ```php
 /**
  * Filter related to puiw generate pdf name orderid format.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1164)
  */
 function puiw_puiw_generate_pdf_name_orderid_format($arg1, $arg2) {
     // Modify the output for puiw generate pdf name orderid format.
@@ -4425,6 +6313,12 @@ add_filter('puiw_generate_pdf_name_orderid_format', 'puiw_puiw_generate_pdf_name
 ```php
 /**
  * Filter related to puiw generate pdf name orderid format.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1164)
  */
 function puiw_puiw_generate_pdf_name_orderid_format($arg1, $arg2) {
     // Modify the output for puiw generate pdf name orderid format.
@@ -4438,6 +6332,12 @@ add_filter('puiw_generate_pdf_name_orderid_format', 'puiw_puiw_generate_pdf_name
 ```php
 /**
  * Filter related to puiw printslips order note customer.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1233)
  */
 function puiw_puiw_printslips_order_note_customer($arg1, $arg2) {
     // Modify the output for puiw printslips order note customer.
@@ -4451,6 +6351,12 @@ add_filter('puiw_printslips_order_note_customer', 'puiw_puiw_printslips_order_no
 ```php
 /**
  * Filter related to puiw printslips order note shopmngr.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1234)
  */
 function puiw_puiw_printslips_order_note_shopmngr($arg1, $arg2) {
     // Modify the output for puiw printslips order note shopmngr.
@@ -4464,6 +6370,12 @@ add_filter('puiw_printslips_order_note_shopmngr', 'puiw_puiw_printslips_order_no
 ```php
 /**
  * Filter related to puiw order items.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1479)
  */
 function puiw_puiw_order_items($arg1, $arg2) {
     // Modify the output for puiw order items.
@@ -4477,6 +6389,12 @@ add_filter('puiw_order_items', 'puiw_puiw_order_items', 10, 2);
 ```php
 /**
  * Filter related to puiw printinventory order note customer.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1440)
  */
 function puiw_puiw_printinventory_order_note_customer($arg1, $arg2) {
     // Modify the output for puiw printinventory order note customer.
@@ -4490,6 +6408,12 @@ add_filter('puiw_printinventory_order_note_customer', 'puiw_puiw_printinventory_
 ```php
 /**
  * Filter related to puiw printinventory order note shopmngr.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1441)
  */
 function puiw_puiw_printinventory_order_note_shopmngr($arg1, $arg2) {
     // Modify the output for puiw printinventory order note shopmngr.
@@ -4503,6 +6427,12 @@ add_filter('puiw_printinventory_order_note_shopmngr', 'puiw_puiw_printinventory_
 ```php
 /**
  * Filter related to puiw order items.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1479)
  */
 function puiw_puiw_order_items($arg1, $arg2) {
     // Modify the output for puiw order items.
@@ -4516,6 +6446,12 @@ add_filter('puiw_order_items', 'puiw_puiw_order_items', 10, 2);
 ```php
 /**
  * Filter related to woocommerce hidden order itemmeta.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L1912)
  */
 function puiw_woocommerce_hidden_order_itemmeta($arg1, $arg2) {
     // Modify the output for woocommerce hidden order itemmeta.
@@ -4529,6 +6465,12 @@ add_filter('woocommerce_hidden_order_itemmeta', 'puiw_woocommerce_hidden_order_i
 ```php
 /**
  * Filter related to puiw order items sort by.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L2103)
  */
 function puiw_puiw_order_items_sort_by($arg1, $arg2) {
     // Modify the output for puiw order items sort by.
@@ -4542,6 +6484,12 @@ add_filter('puiw_order_items_sort_by', 'puiw_puiw_order_items_sort_by', 10, 2);
 ```php
 /**
  * Filter related to puiw order items sort by force.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L2121)
  */
 function puiw_puiw_order_items_sort_by_force($arg1, $arg2) {
     // Modify the output for puiw order items sort by force.
@@ -4555,6 +6503,12 @@ add_filter('puiw_order_items_sort_by_force', 'puiw_puiw_order_items_sort_by_forc
 ```php
 /**
  * Filter related to puiw order items sort desc.
+ *
+ * @param mixed $arg1 Description of the first argument.
+ * @param mixed $arg2 Description of the second argument.
+ * @return mixed Description of the return value.
+ * 
+ * [View source](https://github.com/peprodev/ultimate-invoice/blob/master/include/admin/class-print.php#L2127)
  */
 function puiw_puiw_order_items_sort_desc($arg1, $arg2) {
     // Modify the output for puiw order items sort desc.
