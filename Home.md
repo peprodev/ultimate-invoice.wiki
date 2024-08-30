@@ -1,4 +1,3 @@
-## PeproDev Ultimate Invoice
 
 **PeproDev Ultimate Invoice** is a powerful and highly customizable plugin for WooCommerce that allows you to generate PDF/HTML invoices, packing slips, shipping labels, and more. With over 190 filter hooks and 15 action hooks, this plugin offers extensive flexibility for developers to tailor it to their specific needs.
 
