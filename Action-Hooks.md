@@ -19,7 +19,6 @@
 > If you encounter any issues or have questions, please [open an issue](https://github.com/peprodev/ultimate-invoice/issues) on the repository.
 
 
-
 ## Table of Contents
 
 <details>
@@ -54,7 +53,6 @@
 
 </details>
 
-## Action Hooks
 
 ### General
 
@@ -70,7 +68,7 @@
  */
 function puiw_puiw_printslips_before_create_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printslips before create html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printslips_before_create_html', 'puiw_puiw_printslips_before_create_html', 10, 3);
 ```
@@ -87,7 +85,7 @@ add_action('puiw_printslips_before_create_html', 'puiw_puiw_printslips_before_cr
  */
 function puiw_puiw_printslips_after_create_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printslips after create html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printslips_after_create_html', 'puiw_puiw_printslips_after_create_html', 10, 3);
 ```
@@ -104,7 +102,7 @@ add_action('puiw_printslips_after_create_html', 'puiw_puiw_printslips_after_crea
  */
 function puiw_puiw_printslips_before_return_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printslips before return html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printslips_before_return_html', 'puiw_puiw_printslips_before_return_html', 10, 3);
 ```
@@ -121,7 +119,7 @@ add_action('puiw_printslips_before_return_html', 'puiw_puiw_printslips_before_re
  */
 function puiw_puiw_printslips_after_return_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printslips after return html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printslips_after_return_html', 'puiw_puiw_printslips_after_return_html', 10, 3);
 ```
@@ -138,7 +136,7 @@ add_action('puiw_printslips_after_return_html', 'puiw_puiw_printslips_after_retu
  */
 function puiw_puiw_printinventory_before_create_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printinventory before create html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printinventory_before_create_html', 'puiw_puiw_printinventory_before_create_html', 10, 3);
 ```
@@ -155,7 +153,7 @@ add_action('puiw_printinventory_before_create_html', 'puiw_puiw_printinventory_b
  */
 function puiw_puiw_printinventory_after_create_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printinventory after create html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printinventory_after_create_html', 'puiw_puiw_printinventory_after_create_html', 10, 3);
 ```
@@ -172,7 +170,7 @@ add_action('puiw_printinventory_after_create_html', 'puiw_puiw_printinventory_af
  */
 function puiw_puiw_printinventory_before_return_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printinventory before return html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printinventory_before_return_html', 'puiw_puiw_printinventory_before_return_html', 10, 3);
 ```
@@ -189,7 +187,7 @@ add_action('puiw_printinventory_before_return_html', 'puiw_puiw_printinventory_b
  */
 function puiw_puiw_printinventory_after_return_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printinventory after return html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printinventory_after_return_html', 'puiw_puiw_printinventory_after_return_html', 10, 3);
 ```
@@ -209,7 +207,7 @@ add_action('puiw_printinventory_after_return_html', 'puiw_puiw_printinventory_af
  */
 function puiw_puiw_printinvoice_before_create_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printinvoice before create html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printinvoice_before_create_html', 'puiw_puiw_printinvoice_before_create_html', 10, 3);
 ```
@@ -226,7 +224,7 @@ add_action('puiw_printinvoice_before_create_html', 'puiw_puiw_printinvoice_befor
  */
 function puiw_puiw_printinvoice_after_create_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printinvoice after create html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printinvoice_after_create_html', 'puiw_puiw_printinvoice_after_create_html', 10, 3);
 ```
@@ -243,7 +241,7 @@ add_action('puiw_printinvoice_after_create_html', 'puiw_puiw_printinvoice_after_
  */
 function puiw_puiw_printinvoice_before_return_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printinvoice before return html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printinvoice_before_return_html', 'puiw_puiw_printinvoice_before_return_html', 10, 3);
 ```
@@ -260,7 +258,7 @@ add_action('puiw_printinvoice_before_return_html', 'puiw_puiw_printinvoice_befor
  */
 function puiw_puiw_printinvoice_after_return_html($opt, $opts, $order) {
     // Custom code to modify the behavior of puiw printinvoice after return html.
-    return $$opt;
+    return $opt;
 }
 add_action('puiw_printinvoice_after_return_html', 'puiw_puiw_printinvoice_after_return_html', 10, 3);
 ```
@@ -280,7 +278,7 @@ add_action('puiw_printinvoice_after_return_html', 'puiw_puiw_printinvoice_after_
  */
 function puiw_woocommerce_before_order_itemmeta($item_id, $item, $product) {
     // Custom code to modify the behavior of woocommerce before order itemmeta.
-    return $$item_id;
+    return $item_id;
 }
 add_action('woocommerce_before_order_itemmeta', 'puiw_woocommerce_before_order_itemmeta', 10, 3);
 ```
@@ -297,7 +295,7 @@ add_action('woocommerce_before_order_itemmeta', 'puiw_woocommerce_before_order_i
  */
 function puiw_woocommerce_after_order_itemmeta($item_id, $item, $product) {
     // Custom code to modify the behavior of woocommerce after order itemmeta.
-    return $$item_id;
+    return $item_id;
 }
 add_action('woocommerce_after_order_itemmeta', 'puiw_woocommerce_after_order_itemmeta', 10, 3);
 ```
