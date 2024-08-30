@@ -1,3 +1,4 @@
+<div dir="rtl">
 
 # سفارشی سازی فاکتور ساز: قالب‌ها و ماکروها
 
@@ -18,6 +19,8 @@
 3. **ثبت قالب جدید:**
    - از کد زیر برای ثبت قالب جدید خود در افزونه استفاده کنید. این کد را در فایل `functions.php` قالب خود یا یک افزونه سفارشی قرار دهید.
 
+</div>
+
 ```php
 /**
 * Add custom template to Invoice Templates list
@@ -32,6 +35,8 @@ add_filter("puiw_get_templates_list", function ($templates) {
 }, 10, 1);
 ```
 
+<div dir="rtl">
+
 4. **تنظیم قالب جدید:**
    - به تنظیمات Ultimate Invoice بروید و قالب جدید را به عنوان قالب پیش فرض فاکتور انتخاب کنید.
 
@@ -40,6 +45,8 @@ add_filter("puiw_get_templates_list", function ($templates) {
 ### 1. افزودن پارامترهای پویا به قالب فاکتور
 
 اگر نیاز به افزودن پارامترهای پویا (ماکروها) به قالب فاکتور دارید، از مراحل زیر استفاده کنید:
+
+</div>
 
 ```php
 /**
@@ -57,9 +64,13 @@ add_filter("puiw_get_default_dynamic_params", function($array_macros, $wc_order)
 }, 10, 2);
 ```
 
+<div dir="rtl">
+
 ### 2. حفظ اعداد انگلیسی در ماکروها
 
 برای اطمینان از حفظ اعداد انگلیسی در ماکروها (مثلاً برای کدهای پیگیری)، از هوک زیر استفاده کنید:
+
+</div>
 
 ```php
 /**
@@ -74,9 +85,13 @@ add_filter("puiw_printinvoice_preserve_english_numbers", function($array_macros,
 }, 10, 3);
 ```
 
+<div dir="rtl">
+
 ### 3. حفظ HTML در ماکروها
 
 اگر نیاز دارید که از سنیتایز شدن HTML در ماکروها جلوگیری کنید، از کد زیر استفاده کنید:
+
+</div>
 
 ```php
 /**
@@ -91,7 +106,10 @@ add_filter("puiw_printinvoice_preserve_html_tags", function($array_macros, $opti
    return $array_macros;
 }, 10, 3);
 ```
+<div dir="rtl">
 
 ## نتیجه‌گیری
 
 امیدواریم این راهنما به شما کمک کند تا افزونه PeproDev Ultimate Invoice را مطابق با نیازهای خود سفارشی کنید. اگر سوالی دارید یا به مشکلی برخورد کردید، لطفاً با ما تماس بگیرید.
+
+</div>
